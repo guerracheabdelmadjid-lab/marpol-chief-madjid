@@ -1,0 +1,1527 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#13242D"><link rel="manifest" href="manifest.json">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAACXBIWXMAAAsSAAALEgHS3X78AAAOx0lEQVRogd2UeVDUZ5rH376h+3e2x7pqEqNy930BLaCiBJCzD6DpbvrmRuVSPIgXeBsFURNEEY2BRkRAPPBWdIx466qJUzvzx1amdpMxm9lU7WREoLdemhjN1KRbtGqLoT71q9/ved/3eb7f53kbwPGLGdOAsW/AP3ZMA/4JDMSNaQAnIH5MA8a+gcAFYxqABCaMaQASlDimAf8EBpLeMSEpkOBkiDsSnAwjvNRfIu8OMFLp7eGlQgIT0Zlx6AfzIDPjkIAEJCABRqbNR9+PRmfEIoGJIzvfUV3wjqSnIDPj0WkxiEDtm7CYWVTDqGqh7+im7eqh7eqh15xgVDuZC2t9k0oQoRZumxGHhLwbG2Bk4qMkFeGrUL8F6Iw4dlwRY10zpfkmxXmbtquHseYws3QPK28bK28bs2Q3Y/XntLrTlJZblJZb9PWtvgnF6Mx41C8e4augjbfQAKCI0cFTISGp6IcfsWMKaLUnKe0P6JvbfdJWcKQ61D8BnRaDTp37C9NiUP8EjjjdV11BX3+E0v6AtquHHb8InR6LBKe4U40OgPJSRwNfjQYmoUHJzKV7wfEnjLXNSIQVmx4L+xqcgvJUKF+NRNo4MQWcmAIkyo4KNChfBZdmxmPTY5FwE+Pjg/BgZRMakooFJMKEo1ICUJ76jRFosYAkRK6n1V+kHr7BjluEfRiLBiajAi3K12ACLc5XY1Id/Ys+2omvad1f01tvY+EmgqfChWkoXwPNBCVjH8Zy5uVTD1yjHuhFlCbMPwEef3MxYJTqw82Ultv0bV0oT435Ddfma+A7X8P0SwLvx4LAVOC8B7q+Ap1PQNsDIM4E78Uw/BKx4W3DNrSYfyIalMKobqUcvc+ZnQ0/39wDgLm8R6BFg1MRhYHacotR5YTSeWrU3Ve+BhdqGf5JMaaVLd2X28586fz2r87v+53Pnju/+6ntfN+RE1eSstcy/JNw4bBbvgYe5KmxGfHMlU2Uo/eRWVY0KGWkF14DUL72jcCCVbT6i/RtXVA9tJT2cokQplOmJzQdPe9yue4+fHq7796dYeDLg69cLtexnusM/2T8lSOoIA2OYkY8o7qV2nQNRniv5fQIgI69RJSOzUxgVuyjftE3MmshLP8SXJQOZiS0dF/55j+/o02NBJOUlCmRlCmR4F9ngUnKx0//eOrybbp/Evb6KRQOUIsGq2iNvcw1X2B+iagw3XtVYLgHXiBMxwJTObGLKMefcBYUY4EpqCgDFaRhwnRcNAIp0dH8kz/vvORyubp6rh07daXjdG/H6d5jp+ATBs/fYAWlEuKMl0cwqDUNFWVgQamcefng+BN2yhIsIGXYg1fCACpI9wphBhaQQt95irGuBZuZgIp07jiHp6UHpDICVYxAlU+IBkyN3b6/0+VyDQwMul75c3/uaz0LPljACta499MDUtk87Uh+sQ6Od/kBWv1FLEiFCjO8FAYwYYZnRDo8SMVJLKUce4jMycFDNJhIhwkzEH765HBzmKZcoSpVqEpD1WWS5MUJ9rUbPm2r2uVcv+fI0k2NZRv2bdhzZF1dy8bPjibnVkuSFoeqyxSqUrmqNExTPjXCivDTcBEsgfG1qNJKOXqfrV2BB6Zi4kxvtHlnQJyJ+yczq5z0LZ24f7I7NS7SsUO00+dkf/Nf37tcruf9L/pfDLwYGPjrT8+f/fDjd9//pX9g8MCR05/Utw4MDn377C/Pfvjxf396/mJgsP/FwPP+F4NDQ89++DEkrtAnWIMPtwNW8UtirnPSt3bi/inuHnlhQKTzjDADkxmpzTfZmavxQBUm0bvjpFQPZibXHTrx93dmcBB+dp252th68h/dqIPHLlL8Uoifs0EDwWpOagX1yF00zIIJ0mGnPGkDmCjTA2I9HqyBeVvvoKEWTJDxcomQ6JlBGoW6/G9/6x8W7RoaGsEtsaPn6r4WaO8F7PjI0qD7OTg011BJC1ATEsMvtYQ6TGqkftHH1q3Bg9SYWO9RHoAufxupAfdP9lm8m777LMZL+9UqIdUzgjSd5/p+1Wb3BDp7ru4fNvD3Sxe+fOjLS8cl+tcSSmCz6DtOsJY14n7JmNTgUR6ALn8bqREPSGWsb2Ouc8KrKTW+ukpKjVR/laZos8vlGhoa8s4A3Gat2An8UkmZ8de1/FJYK5ro247DCUgMHuUBTGzwgMSIh6TRa0+zyvbifqmYNOvVVVxsQMUGXGK88+gP7p/ywODg0NDQwOsGXgzA4ODg4PP+Fy6X6+s//mlCqAUR6nEo8RWkWXiAyqeojrbnHCbQedYmNgDo0iNCHW3POZ/CnXigGpNlvb5q5MpNwF9dvL7xZeNfvrSfurK3ufvVCbiNfVzbAvxVXLkJkxhfyybLwoM0vvYttIbLw+33rA3gkizPCPX0Ped9C+uIQC0uM7+ME1ITLs1ChXo2XzdBYTGU1exoOnHxxr99++cf+oc7/XIC/f0v/vz9/1y5+bj20ElzRd2kcBubp0PhBIaTvCwkMxNBaWz7VlrDFfgp9qwN4NIsD8hMBF9H39njU95ABKpxudkdJ2QmNi8DEWROmp07ZV7huHAb5YMkMDkeEekDkkpVJTs2NnQWVdZZS7dubezWlNUEp5SjYiOYEg/eTyTDrJOjCybNzkOEenZIBiGDjYDIzUSQ1rewjv7pBVyk96xNCg2YPCC3EEFaxsZ25rpWIlCDyy241ETIzByBPlC7Iu9Ib9mZu2Vn7pWfe6DdfiRy0Y6irhvFPXfzj/dZWnujluyJKKkzOa/kdd1YfPrOwu6+OaU7VVuay8/dLztzr+zM3YL2azz9Ko5AT8jMI7UCNKwVBxnbTxAhGXDanuQBXGbygMJCBGl8yvbSd58jhHp3kJCbOUK9yFIly940XukYLzdPmeWIKK6N+XhfkKpigjRrotw8M3ZR9PL6eSvq/eOLJ8rNE6RZAUnlMZX7osrq3ovMGS83j1c6xNZqqWMjIjLAwcpMcAK8DMaOk6yVh2CzFBaP8gAus3hAbiUEek7aKqrzDqbMwSUmd5yQW9l8vU+IDhMZOPFl9LIGsKwJVBygLmvy0Vex1ZW0igOgoglUNNGWNrLVlb76auryJrAUBullDZz4Mkxo9OVl+vIyCbl1pJbUjCts1MN97KwNBC8TV/wc/8d4YUBmgaLDs6nOOxzdOoKfif9cj5BbSYWNkJo5mVVIxhpibhExtwhbUM62b2PnbEdTlrsjaMpyds4Ojv0TLL7cHeGkr0EyqwipmVDYCIXtlU4ZENVKStt9LCofF5teFvpNA3KrZxQ2gpfJ3NTB3NxBhOjwUPurq4TCRgqNhMCAS0yE1EyKsgi+nhDocaGBlJqhSpER52VyhQYS/s8xY+IsrthICA2/rhJqJ0J0zLVO+o5T8LjC5o02gMttnlHYCaGRo1lFaX+IRS/CJWZcYXcvcSRmRGJGZFaOBLYTkVp8RCZcYUflNm6Ygy0yccRmTG4dp8xmCbN8RSa22Dxemc0UGDG5DZVaXi2BSy1YZD617T7bsJ7gG4bb5FkbcA/RM6F2UpRF//QCa42TDNERYQ5cbiVD7R3nbqUtrplrqrp44xFbZMos23mp7zGTb8xZ3dBx7tbOwz0B8SU7mk4d6uqtrGn1iy2ub73Qef6WYUldSuG2FTucTL6RG2aH+cMcZIjOZ1kTrfEqITF5q0oBDdi9ItRBikyo+mPK8SdoYgUpNmEK+0RlzpM/fHPi8r32szf/9O1/T4rI23/00qN//ybaUr16V9u1O08v9T0O1606+7uH25tOXrvz9YGOK3WHe6bOKbx+7/fr6zs/c54HM9K4oQ6oXmzGPiqhdD5GMqvhhQx1eCkMEAqHt4RlkwIja62TdvA6KbNhMut70Qu7L939zHn+YGfv0TN9acU1j37/H1dufbWv7eL6+s5rd59euPEoPHP1xRuPD3dfU+pXb9zb1dh+OWBB6fV7T9fubm85eX1qdNG/ROXjCmiA3nCFuamTFGYRYdneqwLQq/co4JPWdJ25uRPnGSZG5m/e3z11btHEiLyVNUfy1x0o2fS5PL1y3Z6OJVsOz7NUZ5buzFuzv2Jr8/tRBcA/Y9r8RbWf9xw9e1NbXDM7a93xi3cOdPaGpFQgQTqfta3U5luEMo+Q26EBryUBIjT7DQjLIaVWbH4Jtf0Ba3ULyTdyJFY8NAdXOBCpDZXbfUQWltDCltimxpdPnl88ObZsfGTBlLiy6cnLyNBsRGZnCS24wsEUmDG5gy21ozI7wTf4VDRROh9j8UtJiZUIy3kjSQAeeCPCc6GH+KXU9gfMTR2kwkFKbeSsfDI8lwjL4Srhc3xkQU5rr6H+5MLjN3V7upM2tWhrO6Z8VILJHeOGN3CVeeSsfK7cTkptrLWtlK7HWMpKUmKBE3hDPW9uICyHUOaTEhsWU0o79CWt6Xdo4jJSkEUosgllPqHMwxXZE2YvjF6+78Pk5bFrDkav2De/snF+ZeOEqCJckQMlKvMJRTYpyMLiltAaeqnNt2DvxVYYf3MxgAjPGw3KfFLuIMLzmNXt4PgT1qpmPLqEKzSTEhsRmkso8/HwPCws1w03qoiMKMRCc4mwXFJq4wrN+JzFPssPga7HzC1dREQBKbND9aNSAsjwvFGizCfDcrkiK5pRTW/opRx9wNpwDM2oIiMKuVLbOIGJK7JwxdZxYitXaOHyTVx40wpQ7VpWVRul7T698Rpq2MgVW8mwXHJWwahlADI8f/Qo88lZBVypnSvPRg0bGdtPUdruUZtvMWrPsFa1+Bbv5eTu5OTuZC/e6/NxC6Omh3r4JqXtPqO2BzFv4SpyuFI7lK4seBsNAIp4SyIKSWUBV+bgSmxEdAli3upT2cyoOU3/7BJt/1Xa/qv0+kuM2h7WqhbE+gkxr5QrsY9Ijyh8++qAVBa+GyKKIGH5XKmDK7RyJQ4yNA92V1lAhuWNBKUOMjSfnDW8+R3VBTDduyVyISSiCL67y7gVu+PvuhwgZxWNaQAZsXBMA8a8AW7EojEN4EYuHtMAbmTxmAZwo4rHNIAbVTKmAdyo0jEN4M4uG9OA/3cFb8n/AdxJaapXfjTdAAAAAElFTkSuQmCC">
+<title>MARPOL/CHIEF MADJID</title>
+<style>:root{--paper:#F1F4F2;--ink:#13242D;--muted:#566870;--line:#C9D3D0;--card:#FFFFFF;--ok:#1E7B46;--ko:#B3261E;--head:"Roboto Condensed","Arial Narrow","sans-serif-condensed",sans-serif;--body:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#0F1A20;--ink:#E7EFEC;--muted:#9DB0B6;--line:#2A3C45;--card:#16262E;--ok:#58C98A;--ko:#FF8A80}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--body);padding-bottom:76px}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 14px}
+header .t{font:700 22px var(--head);letter-spacing:.5px;display:flex;align-items:baseline;gap:8px}
+header .t small{font:400 13px var(--body);color:var(--muted)}
+#q{width:100%;margin-top:8px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+main{padding:14px;max-width:760px;margin:0 auto}
+.intro{color:var(--muted);margin:2px 0 14px}
+.h{font:700 26px var(--head);margin:4px 0 8px}
+.grid{display:grid;gap:12px}
+.card{display:flex;gap:14px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-left:10px solid var(--c);border-radius:6px;padding:12px 14px;color:var(--ink);font:inherit;cursor:pointer}
+.num{font:700 46px/1 var(--head);min-width:64px;text-align:center;color:var(--c)}
+.ct{display:flex;flex-direction:column}.ct b{font-size:18px}.ct small{color:var(--muted)}
+.ahead{display:flex;gap:14px;align-items:center;border-left:10px solid var(--c);padding:6px 0 6px 12px;margin:6px 0 14px}
+.ahead h1{font:700 28px var(--head);margin:0}.ahead p{margin:0;color:var(--muted)}
+.back{background:none;border:0;color:var(--ink);font:600 15px var(--body);padding:6px 0;cursor:pointer}
+details{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--line));border-radius:6px;margin-bottom:10px}
+summary{padding:13px 14px;font-weight:600;cursor:pointer}
+details ul{margin:0;padding:2px 16px 14px 32px}
+details li{margin:7px 0}
+.note{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:18px}
+.zone{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:10px}
+.zone.med{border-left:5px solid var(--ok)}.zone p{margin:4px 0 0}
+.pill{display:inline-block;margin-top:8px;background:var(--ok);color:var(--paper);border-radius:99px;padding:2px 10px;font-size:12px;font-weight:600}
+.gl{display:flex;gap:12px;border-bottom:1px solid var(--line);padding:9px 0}.gl b{min-width:88px}.gl span{color:var(--muted)}
+.hit{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:6px;padding:10px 12px;margin-bottom:8px;color:var(--ink);font:inherit;cursor:pointer}
+.hit span{display:block;color:var(--muted);font-size:14px;margin-top:3px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:14px}
+.tool h2{font:700 19px var(--head);margin:0 0 8px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+label{display:flex;flex-direction:column;font-size:13px;color:var(--muted);gap:3px}
+input,select{padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);font:16px var(--body)}
+.out{margin:10px 0 4px;font-size:17px}.ok{color:var(--ok);font-weight:600}.ko{color:var(--ko);font-weight:600}
+.tool small{color:var(--muted)}
+.cl .chk{flex-direction:row;align-items:flex-start;gap:12px;padding:9px 14px;font-size:16px;color:var(--ink);border-top:1px solid var(--line)}
+.cl input{width:22px;height:22px;margin-top:2px;flex:none}
+.cnt{float:right;color:var(--muted);font-weight:400}
+.ghost{margin:10px 14px 14px;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;color:var(--ink);font:inherit}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tab{flex:1;background:none;border:0;padding:12px 2px;color:var(--muted);font:600 13px var(--body);cursor:pointer;border-top:3px solid transparent}
+.tab.on{color:var(--ink);border-top-color:var(--ink)}
+:focus-visible{outline:3px solid #2B6CB0;outline-offset:2px}
+header .t{justify-content:space-between}#shipname{font:600 14px var(--body);color:var(--muted)}
+.pills{display:flex;gap:6px;overflow-x:auto;margin:0 0 12px;padding-bottom:2px}
+.pill{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 14px;font:600 14px var(--body);cursor:pointer}
+.pill.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:14px}
+.panel h2,.ph h2{font:700 20px var(--head);margin:0 0 8px}.ph{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.ph h2{margin:0}
+.big{font:700 24px var(--head);margin:0}.mut{color:var(--muted);font-size:14px;margin:4px 0 10px}
+.mini{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:8px;padding:7px 11px;font:600 13px var(--body);cursor:pointer}
+.mini.pr,.primary{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.primary{width:100%;border-radius:10px;padding:14px;font:700 16px var(--body);margin-top:10px;border:0;cursor:pointer}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.tl{margin:0 0 12px}
+.al{display:flex;flex-direction:column;border-left:5px solid var(--line);padding:6px 10px;margin:6px 0;background:var(--paper);border-radius:4px}.al span{font-size:14px}
+.ko2,.al.ko2{border-left-color:var(--ko)}.warn2,.al.warn2{border-left-color:#D08A00}.ok2{color:var(--ok)}
+.tk{padding:8px 0;border-top:1px solid var(--line)}.tkh{display:flex;justify-content:space-between;gap:8px}
+.bar{height:10px;background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--ok)}.bar i.a{background:#D08A00}.bar i.r{background:var(--ko)}
+.cert{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 0;color:var(--ink);font:inherit;cursor:pointer}
+.cn{flex:1;display:flex;flex-direction:column}.cn small{color:var(--muted)}.cert em{font-style:normal;font-size:12px;font-weight:600;text-align:right}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--line);flex:none}.dot.ok2{background:var(--ok)}.dot.warn2{background:#D08A00}.dot.ko2{background:var(--ko)}
+em.ko2{color:var(--ko)}em.warn2{color:#B26A00}em.na{color:var(--muted)}
+.ent{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:10px}
+.eh{display:flex;gap:10px;align-items:center}.eh small{display:block;color:var(--muted)}
+.code{flex:none;width:34px;height:34px;border-radius:6px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font:700 18px var(--head)}.code.g{background:#2E7D4F;color:#fff}
+.ed{margin-top:8px;display:grid;gap:4px}.ed div{display:flex;justify-content:space-between;gap:12px;font-size:14px;border-top:1px dashed var(--line);padding-top:4px}.ed span{color:var(--muted)}.ed b{font-weight:600;text-align:right}
+.struck{opacity:.65}.struck .eh b,.struck .ed{text-decoration:line-through}.stk{margin-top:8px;color:var(--ko);font-size:13px;font-weight:600}.vis{margin-top:8px;font-size:12px;color:var(--ok);font-weight:600}
+.empty{color:var(--muted);text-align:center;padding:24px 0}
+#sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:20;align-items:flex-end;justify-content:center}#sheet.open{display:flex}
+.sheet-in{background:var(--paper);width:100%;max-width:760px;max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;padding:14px 16px 24px}
+.sh-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.sh-h b{font:700 20px var(--head)}.x{border:0;background:none;color:var(--ink);font-size:20px;padding:6px 10px;cursor:pointer}
+.fld{margin:10px 0}.fld small{color:var(--muted)}textarea{padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:16px var(--body)}
+.fld input,.fld select{background:var(--card)}
+.ferr{min-height:0;color:var(--ko);font-weight:600;font-size:14px;margin-top:8px}.ferr.warn{color:#B26A00}.note2{color:var(--muted);font-size:14px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;margin-bottom:8px;color:var(--ink);font:inherit;cursor:pointer}
+.tag{display:inline-block;margin-top:8px;background:var(--ok);color:var(--paper);border-radius:99px;padding:2px 10px;font-size:12px;font-weight:600}
+#toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:99px;opacity:0;transition:.2s;z-index:30;pointer-events:none;font-size:14px}#toast.on{opacity:1;transform:translate(-50%,0)}
+@media print{header,nav,.noprint,.pills,#sheet{display:none!important}body{padding:0;background:#fff;color:#000}.ent{break-inside:avoid}}
+.hr{display:flex;align-items:center;gap:10px}#lang{font-weight:700;letter-spacing:.5px}
+#bell{position:relative;display:flex;align-items:center;padding:7px 9px}#bell.dot::after{content:"";position:absolute;top:2px;right:2px;width:10px;height:10px;border-radius:50%;background:var(--ko);border:2px solid var(--paper)}
+.sub{font:700 18px var(--head);margin:18px 0 8px}.news .ns{margin:8px 0 0;font-size:14px}.news a,.lnk{color:var(--ink)}.lnk{text-decoration:none;display:inline-block}
+.panel input{width:100%}
+.lock{display:none;position:fixed;inset:0;z-index:60;background:var(--paper);align-items:center;justify-content:center;padding:20px}.lock.on{display:flex}
+.lk{width:100%;max-width:340px;text-align:center}.lkt{font:700 24px var(--head);margin-bottom:6px}#lkin{width:100%;font-size:26px;text-align:center;letter-spacing:6px;padding:12px;margin:12px 0}
+.lk .primary,.lk .ghost{width:100%;margin:8px 0 0}
+.robar{background:#B3261E;color:#fff;border-radius:6px;padding:8px 12px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;font-size:14px}
+body.ro .pr{display:none}
+.dl{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:8px 0}.dd{min-width:76px;font-weight:700}.dt{flex:1;display:flex;flex-direction:column}.dt small{color:var(--muted)}
+.dl.ko2 .dd{color:var(--ko)}.dl.warn2 .dd{color:#B26A00}.dl.ok2 .dd{color:var(--ok)}
+.pr2{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.thumbs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:10px 0}.ph1 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--line);cursor:pointer}
+.big-img{width:100%;border-radius:6px}</style></head>
+<body>
+<header><div class="t"><span>MARPOL/CHIEF MADJID</span><span class="hr"><span id="shipname"></span><button id="bell" class="mini" type="button"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></button><button id="lang" class="mini" type="button">EN</button></span></div>
+<input id="q" type="search" placeholder="Rechercher dans les annexes (ppm, ECA, BDN...)" aria-label="Rechercher"></header>
+<main id="main"></main>
+<div id="sheet"></div><div id="toast"></div>
+<nav>
+<button class="tab on" data-tab="bord">Bord</button>
+<button class="tab" data-tab="reg">Registres</button>
+<button class="tab" data-tab="tools">Outils</button>
+<button class="tab" data-tab="ref">Annexes</button>
+</nav>
+<script>
+const ANNEXES = [
+{id:"I", name:"Hydrocarbures", color:"#1B1B1B", tag:"Pollution par les hydrocarbures", topics:[
+{t:"Champ d'application et définitions", b:[
+"S'applique à tous les navires ; beaucoup d'exigences visent les navires de 400 GT et plus (pétroliers : 150 GT et plus pour la certification).",
+"Hydrocarbures : pétrole sous toutes formes, y compris brut, fuel, boues (sludge), résidus et produits raffinés.",
+"Mélange d'hydrocarbures : tout mélange contenant des hydrocarbures (eaux de cale, eaux de lavage de caisses à fuel...).",
+"Régions de la salle des machines : eaux de cale, boues des séparateurs, fuites, huiles usagées."]},
+{t:"Visites et certificat IOPP", b:[
+"Certificat IOPP (International Oil Pollution Prevention) avec Supplément : formulaire A pour non-pétroliers, formulaire B pour pétroliers.",
+"Validité maximale 5 ans. Visites : initiale, de renouvellement, intermédiaire et annuelle.",
+"Le certificat et son supplément doivent être à bord et à jour : premier document demandé en PSC."]},
+{t:"Rejet des eaux de cale machine (Reg. 15)", b:[
+"Navires de 400 GT et plus. Rejet à la mer autorisé seulement si TOUTES les conditions suivantes sont réunies :",
+"• le navire est en route (proceeding en route) ;",
+"• teneur en hydrocarbures de l'effluent sans dilution ≤ 15 ppm ;",
+"• l'équipement de filtrage (séparateur 15 ppm) est en fonctionnement, avec alarme et arrêt automatique ;",
+"• le mélange ne provient pas des cales de chambre des pompes cargaison (pétroliers) et n'est pas mélangé à des résidus de cargaison.",
+"Dans une zone spéciale, mêmes conditions strictes : toute dilution ou dérivation (bypass) est interdite.",
+"Navires de moins de 400 GT : conserver à bord et décharger à terre, ou rejeter selon les règles applicables à leur catégorie.",
+"Interdit : utiliser le by-pass, le tuyau « magique », diluer l'effluent pour atteindre 15 ppm."]},
+{t:"Séparateur d'eaux de cale (Reg. 14)", b:[
+"Équipement agréé selon MEPC.107(49) : séparateur avec alarme de teneur 15 ppm et dispositif d'arrêt automatique.",
+"Contrôles : étalonnage du 15 ppm meter, essai d'alarme, état des filtres, électrovanne de recirculation, fonctionnement de l'arrêt automatique.",
+"La mémoire/enregistreur du 15 ppm meter doit conserver les données (au moins 18 mois selon la résolution applicable) : vérifier le modèle à bord.",
+"Après chaque rejet : mention dans le Oil Record Book (code D ou E) et état de l'équipement (code F)."]},
+{t:"Résidus d'hydrocarbures / boues (Reg. 12, 13)", b:[
+"Reg. 12 : les navires de 400 GT et plus doivent avoir des caisses à boues d'une capacité suffisante pour la durée du voyage.",
+"Reg. 13 : raccord standard de rejet vers installation de réception (flange) : diamètre extérieur 215 mm, cercle de perçage 183 mm, 6 trous de 22 mm, épaisseur 20 mm (à confirmer sur le plan du navire).",
+"Les boues ne se rejettent pas en mer : transfert à terre ou incinérateur agréé (selon équipement du bord).",
+"Le reçu de l'installation de réception (MARPOL Receipt) doit être conservé avec le Oil Record Book."]},
+{t:"Oil Record Book, Partie I (salle des machines)", b:[
+"Obligatoire pour tout navire de 400 GT et plus (pétroliers de 150 GT et plus). La Partie II concerne les opérations de cargaison des pétroliers.",
+"Chaque opération est signée par l'officier responsable ; chaque page est signée par le Commandant.",
+"Conservation : 3 ans après la dernière inscription, à bord, à portée de main pour inspection.",
+"Codes des opérations :",
+"A : ballastage ou nettoyage des caisses à combustible",
+"B : rejet d'eau de ballast ou de lavage des caisses à combustible",
+"C : collecte et élimination des résidus (boues et autres résidus d'hydrocarbures)",
+"D : rejet à la mer non automatique (ou autre élimination) des eaux de cale accumulées en salle des machines",
+"E : rejet automatique des eaux de cale ou élimination par le système approuvé",
+"F : état de l'équipement de filtrage des hydrocarbures",
+"G : rejets accidentels ou exceptionnels",
+"H : soutage de combustible ou d'huile de graissage en vrac",
+"I : procédures opérationnelles supplémentaires et remarques générales",
+"Chaque inscription : date, code, numéro de rubrique, volumes, positions et détails. Aucune ligne blanche, aucune surcharge : une erreur se barre d'un trait, se paraphe et se corrige à côté."]},
+{t:"SOPEP (Reg. 37)", b:[
+"Plan d'urgence de bord contre la pollution par les hydrocarbures, approuvé par l'Administration. Obligatoire pour 400 GT et plus (pétroliers 150 GT et plus).",
+"Contenu principal : procédures de notification, liste des autorités et contacts, actions à bord pour limiter les rejets, coordination avec les autorités.",
+"Matériel SOPEP : absorbants, barrières, sciure/produit adsorbant, seaux, pelles, produits dispersants selon le plan. Inventaire à vérifier régulièrement.",
+"Exercices : drills SOPEP consignés au journal de bord."]},
+{t:"Régions spéciales et régions polaires", b:[
+"Zones spéciales Annexe I : Méditerranée, Baltique, mer Noire, mer Rouge, zone des Golfes, golfe d'Aden, Antarctique, eaux du Nord-Ouest de l'Europe, zone d'Oman de la mer d'Arabie, eaux de l'Afrique du Sud australe.",
+"Antarctique (Reg. 43) : interdiction de transporter ou utiliser du fuel lourd (HFO) comme combustible ou cargaison.",
+"Arctique : interdiction d'usage du HFO depuis le 1er juillet 2024 pour la plupart des navires, avec dérogations possibles jusqu'en 2029. À vérifier selon le pavillon et l'itinéraire."]},
+{t:"Pétroliers : critères de rejet (aperçu)", b:[
+"Hors zone spéciale, rejet de mélange d'hydrocarbures de la zone cargaison autorisé seulement si : > 50 milles de la terre la plus proche, en route, débit instantané ≤ 30 litres par mille marin, quantité totale ≤ 1/30 000 de la cargaison, et ODME en fonctionnement.",
+"Dans les zones spéciales : rejet de la zone cargaison interdit (sauf eaux de ballast propres/séparées).",
+"Ces points sont un aperçu : le détail relève du Manuel d'exploitation du pétrolier et du plan ODME."]},
+{t:"Bonnes pratiques du chef mécanicien", b:[
+"Faire des essais périodiques du séparateur et de l'alarme, et inscrire l'état du séparateur (code F).",
+"Surveiller le niveau des caisses à boues et de cale : ne jamais attendre la saturation avant un rejet à terre.",
+"Scellés/verrouillage des vannes de rejet à la mer et du by-pass (suivre la procédure du SMS).",
+"Garder les reçus de port avec le Oil Record Book et croiser les volumes (consommation, production de boues).",
+"Former les officiers de quart : une inscription fausse engage la responsabilité personnelle, en plus du navire."]}
+]},
+{id:"II", name:"Substances liquides nocives", color:"#D08A00", tag:"Produits chimiques en vrac (NLS)", topics:[
+{t:"Catégories de substances", b:[
+"Catégorie X : danger majeur pour les ressources marines ou la santé humaine, rejet interdit en mer.",
+"Catégorie Y : danger pour les ressources marines ou les agréments, restrictions de rejet de quantité.",
+"Catégorie Z : danger mineur, restrictions moins strictes.",
+"OS (Other Substances) : sans danger, hors annexe.",
+"La liste figure au chapitre 17/18 du Code IBC et dans les circulaires MEPC."]},
+{t:"Conditions de rejet", b:[
+"Résidus de X, Y, Z : rejet autorisé seulement sous conditions : navire en route à vitesse minimale (7 nœuds auto-propulsé), sous la ligne de flottaison, à plus de 12 milles de la terre, profondeur d'eau d'au moins 25 m.",
+"Catégorie X : prélavage obligatoire avec rejet des eaux de prélavage vers une installation de réception.",
+"Antarctique : tout rejet de substances nocives liquides interdit.",
+"Zone spéciale : en pratique l'Annexe II ne prévoit une zone spéciale que pour l'Antarctique."]},
+{t:"Documents et plans", b:[
+"Certificat d'aptitude (NLS ou IBC/BCH) et Manuel P&A (Procedures and Arrangements Manual) approuvé.",
+"Cargo Record Book (NLS) : opérations de chargement, déchargement, nettoyage, rejets. Conservation : 3 ans.",
+"Plan d'urgence de bord pour les substances liquides nocives (SMPEP)."]}
+]},
+{id:"III", name:"Substances en colis", color:"#B3261E", tag:"Substances préjudiciables en colis", topics:[
+{t:"Principe", b:[
+"Concerne les substances nuisibles transportées en colis, conteneurs, citernes mobiles, camions-citernes ou wagons-citernes.",
+"Les polluants marins sont identifiés par le Code IMDG (marque : poisson et arbre).",
+"Exigences : emballage adapté, marquage et étiquetage, documentation (déclaration de marchandises dangereuses), arrimage, limites de quantité.",
+"Le jet à la mer des substances en colis est interdit, sauf nécessité de sauvegarder la sécurité du navire ou la vie humaine."]}
+]},
+{id:"IV", name:"Eaux usées", color:"#7A4B2A", tag:"Sewage", topics:[
+{t:"Application et certificat", b:[
+"Navires de 400 GT et plus, ou certifiés pour plus de 15 personnes.",
+"Certificat ISPP (International Sewage Pollution Prevention) : validité maximale 5 ans, visites de renouvellement/initiale.",
+"Équipements acceptés : station de traitement agréée, installation de broyage et désinfection, ou caisse de rétention."]},
+{t:"Critères de rejet", b:[
+"Station de traitement agréée : rejet autorisé en tout lieu si l'effluent ne laisse pas de matières flottantes visibles ni de décoloration de l'eau.",
+"Eaux broyées et désinfectées : rejet à plus de 3 milles marins de la terre la plus proche.",
+"Eaux non broyées ni désinfectées : plus de 12 milles marins, navire en route à au moins 4 nœuds, rejet non instantané (débit modéré).",
+"Mer Baltique : zone spéciale pour les navires à passagers, avec règles renforcées (azote/phosphore) : à vérifier selon la date de construction."]},
+{t:"Exploitation", b:[
+"Surveiller les échantillons de l'effluent et l'état du chlorateur/UV.",
+"Éviter de rejeter dans les ports ou près des côtes. Raccord standard du collecteur de réception identique en principe à celui des hydrocarbures."]}
+]},
+{id:"V", name:"Déchets", color:"#2E7D4F", tag:"Garbage", topics:[
+{t:"Règle de base", b:[
+"Le rejet de tous les déchets à la mer est interdit, sauf les cas expressément autorisés (ci-dessous).",
+"Toujours interdits : plastiques sous toutes formes (cordages, filets, sacs), huile de cuisson, cendres d'incinérateur issues de plastiques, déchets d'exploitation, déchets électroniques, engins de pêche.",
+"Zone spéciale (dont la Méditerranée) : règles plus restrictives, voir le tableau des distances."]},
+{t:"Distances de rejet autorisées", b:[
+"Déchets alimentaires broyés (≤ 25 mm), hors zone spéciale : plus de 3 milles marins de la terre la plus proche.",
+"Déchets alimentaires non broyés, hors zone spéciale : plus de 12 milles marins.",
+"Déchets alimentaires en zone spéciale : plus de 12 milles marins, broyés ou macérés à 25 mm maximum, navire en route.",
+"Résidus de cargaison non nocifs pour le milieu marin (non-HME) : plus de 12 milles marins hors zone spéciale ; conditions particulières en zone spéciale.",
+"Carcasses d'animaux : aussi loin que possible de la terre, dans les conditions de la règle.",
+"Agents de nettoyage et additifs non nocifs dans les eaux de lavage : autorisés."]},
+{t:"Documents obligatoires", b:[
+"Plan de gestion des déchets (Garbage Management Plan) : 100 GT et plus, ou certifiés pour 15 personnes et plus. Personne désignée responsable.",
+"Garbage Record Book : 400 GT et plus, ou certifiés pour 15 personnes et plus. Conservation : 2 ans après la dernière inscription.",
+"Chaque inscription : date et heure, position, catégorie, quantité estimée en m³, opération (rejet à la mer, installation de réception, incinération), signature ; signature du Commandant à chaque page.",
+"Placards (affiches) en langue de travail et en anglais, français ou espagnol : navires de 12 m et plus et plates-formes."]},
+{t:"Catégories de déchets du registre", b:[
+"Plastiques ; déchets alimentaires ; déchets domestiques ; huile de cuisson ; cendres d'incinérateur ; déchets d'exploitation ; carcasses d'animaux ; engins de pêche ; déchets électroniques ; résidus de cargaison (HME ou non).",
+"Déchets accidentellement perdus : inscription et notification aux autorités de l'État côtier selon la gravité."]}
+]},
+{id:"VI", name:"Pollution de l'air", color:"#2B6CB0", tag:"Émissions et efficacité énergétique", topics:[
+{t:"Soufre (SOx) : teneur du combustible", b:[
+"Limite mondiale : 0,50 % m/m (depuis le 1er janvier 2020).",
+"Zones de contrôle des émissions (ECA) : 0,10 % m/m.",
+"Méditerranée : ECA SOx en vigueur depuis le 1er mai 2025 (limite 0,10 %).",
+"Alternative autorisée : épurateur de gaz d'échappement (scrubber/EGCS) approuvé, avec équivalence de réduction.",
+"Changement de combustible avant l'entrée en ECA : procédure écrite, volumes en caisses, consigné au journal avec date, heure et position."]},
+{t:"Oxydes d'azote (NOx)", b:[
+"Concerne les moteurs diesel marins de plus de 130 kW installés à bord, hors ceux exclus par la règle.",
+"Tier I (moteurs de 2000 à 2010), Tier II (installés à partir du 1er janvier 2011), Tier III (à partir du 1er janvier 2016, uniquement dans les NECA).",
+"NECA actuelles : Amérique du Nord, Caraïbes des États-Unis, Baltique et mer du Nord (Tier III applicable à partir de 2021 dans ces deux dernières).",
+"Documents : certificat EIAPP du moteur, Dossier technique (Technical File), registre des paramètres (Record Book of Engine Parameters)."]},
+{t:"Soutage : BDN et échantillons", b:[
+"Bunker Delivery Note (BDN) : conservation 3 ans après la livraison, avec la preuve de teneur en soufre.",
+"Échantillon MARPOL scellé et signé, conservé à bord au moins 12 mois ou jusqu'à la consommation complète du combustible.",
+"Le fournisseur doit être enregistré selon la législation locale. Le combustible ne doit pas contenir de substances nocives ni de déchets chimiques."]},
+{t:"Efficacité énergétique : EEXI, CII, SEEMP", b:[
+"Navires de 400 GT et plus : EEDI (navires neufs), EEXI (navires existants, depuis 2023), SEEMP.",
+"CII (Carbon Intensity Indicator) : navires de 5000 GT et plus, depuis le 1er janvier 2023, avec notes de A à E.",
+"Note D trois années de suite, ou note E une année : plan d'actions correctives dans le SEEMP Partie III.",
+"Collecte des données de consommation (DCS IMO) : navires de 5000 GT et plus."]},
+{t:"Autres exigences", b:[
+"Substances appauvrissant la couche d'ozone (ODS) : rejet délibéré interdit, installations nouvelles contenant des ODS interdites (sauf HCFC avant 2020).",
+"Composés organiques volatils (VOC) pour les pétroliers : plan de gestion des VOC.",
+"Incinérateurs de bord : agréés MEPC.76(40), interdiction d'incinérer certains produits (PCB, cargaison, plastiques contenant des métaux lourds).",
+"Certificat IAPP (International Air Pollution Prevention) avec supplément ; certificat IEE (International Energy Efficiency Certificate)."]}
+]}
+];
+
+const ZONES = [
+{a:"Annexe I (hydrocarbures)", z:"Méditerranée, Baltique, mer Noire, mer Rouge, zone des Golfes, golfe d'Aden, Antarctique, eaux du Nord-Ouest de l'Europe, zone d'Oman de la mer d'Arabie, Afrique du Sud australe", med:true},
+{a:"Annexe II (NLS)", z:"Antarctique", med:false},
+{a:"Annexe IV (eaux usées)", z:"Baltique (navires à passagers)", med:false},
+{a:"Annexe V (déchets)", z:"Méditerranée, Baltique, mer Noire, mer Rouge, zone des Golfes, mer du Nord, Antarctique, Grande Caraïbe", med:true},
+{a:"Annexe VI SOx (0,10 %)", z:"Baltique, mer du Nord, Amérique du Nord, Caraïbes des États-Unis, Méditerranée (depuis le 1er mai 2025). Les ECA Arctique canadien et mer de Norvège sont entrées en vigueur le 1er mars 2026 (limites de combustible à partir de 2027). L'ECA Atlantique Nord-Est, adoptée au MEPC 84, entre en vigueur le 1er septembre 2027 : vérifier les dates.", med:true},
+{a:"Annexe VI NOx (Tier III)", z:"Amérique du Nord, Caraïbes des États-Unis, Baltique, mer du Nord", med:false}
+];
+
+const CHECKLISTS = [
+{id:"c1", t:"Salle des machines : avant inspection PSC (Annexe I)", items:[
+"Certificat IOPP + Supplément à jour, visites annuelles/intermédiaires visées",
+"Oil Record Book Partie I : pas de blancs, signatures, pages signées par le Commandant",
+"Reçus des installations de réception rattachés au ORB",
+"Séparateur 15 ppm : essai d'alarme et arrêt automatique effectués et notés",
+"15 ppm meter étalonné (certificat valide), mémoire de données disponible",
+"Caisses à boues et de cale : niveaux cohérents avec les écritures du ORB",
+"Vannes de rejet à la mer et by-pass : plombées / sans modification",
+"SOPEP à bord, contacts à jour, matériel SOPEP complet",
+"Raccord standard de rejet (Reg. 13) à bord et accessible",
+"Pas de traces d'hydrocarbures dans les cales ni sur les tuyauteries"]},
+{id:"c2", t:"Déchets (Annexe V)", items:[
+"Plan de gestion des déchets à bord, personne responsable désignée",
+"Garbage Record Book rempli et signé, conservé 2 ans",
+"Placards affichés en langue de travail et en anglais/français/espagnol",
+"Tri des déchets en place (plastiques, ordures ménagères, huile de cuisson)",
+"Reçus de décharge au port conservés",
+"Broyeur à déchets alimentaires fonctionnel (25 mm)"]},
+{id:"c3", t:"Soutage et émissions (Annexe VI)", items:[
+"BDN reçu et archivé (3 ans), teneur en soufre vérifiée",
+"Échantillon MARPOL scellé et signé, conservé au moins 12 mois",
+"Procédure de changement de combustible affichée et appliquée en ECA",
+"Journal de changement de combustible : date, heure, position, volumes",
+"Certificats IAPP, EIAPP et Dossier technique des moteurs à bord",
+"SEEMP (avec Partie III si nécessaire) et certificat IEE à bord"]},
+{id:"c4", t:"Eaux usées (Annexe IV)", items:[
+"Certificat ISPP valide",
+"Station de traitement : fonctionnement et alarme contrôlés",
+"Caisse de rétention : niveau, vanne de rejet fermée en zone interdite",
+"Raccord standard de collecte disponible"]}
+];
+
+const GLOSSARY = [
+["ODME","Oil Discharge Monitoring Equipment : contrôle des rejets des pétroliers"],
+["OWS","Oily Water Separator : séparateur d'eaux de cale"],
+["ORB","Oil Record Book : livre des hydrocarbures"],
+["GRB","Garbage Record Book : livre des déchets"],
+["BDN","Bunker Delivery Note : bon de livraison de combustible"],
+["ECA","Emission Control Area : zone de contrôle des émissions"],
+["NECA","NOx Emission Control Area : ECA pour les NOx"],
+["SECA","SOx Emission Control Area : ECA pour les SOx"],
+["SOPEP","Shipboard Oil Pollution Emergency Plan"],
+["SMPEP","Shipboard Marine Pollution Emergency Plan (NLS)"],
+["IOPP","International Oil Pollution Prevention certificate"],
+["IAPP","International Air Pollution Prevention certificate"],
+["EIAPP","Engine IAPP : certificat de moteur"],
+["ISPP","International Sewage Pollution Prevention certificate"],
+["IEE","International Energy Efficiency certificate"],
+["EEXI","Energy Efficiency Existing ship Index"],
+["EEDI","Energy Efficiency Design Index"],
+["CII","Carbon Intensity Indicator"],
+["SEEMP","Ship Energy Efficiency Management Plan"],
+["EGCS","Exhaust Gas Cleaning System : épurateur (scrubber)"],
+["HFO","Heavy Fuel Oil : fuel lourd"],
+["HME","Harmful to the Marine Environment"],
+["PSC","Port State Control : contrôle par l'État du port"],
+["NLS","Noxious Liquid Substances : substances liquides nocives"],
+["P&A Manual","Procedures and Arrangements Manual (Annexe II)"]
+];
+const EN = {
+ANNEXES: [
+{id:"I", name:"Oil", color:"#1B1B1B", tag:"Prevention of pollution by oil", topics:[
+{t:"Scope and definitions", b:[
+"Applies to all ships; many requirements target ships of 400 GT and above (oil tankers: certification from 150 GT).",
+"Oil means petroleum in any form, including crude oil, fuel oil, sludge, oil refuse and refined products.",
+"Oily mixture: any mixture containing oil (bilge water, fuel tank washings...).",
+"Machinery space: bilge water, separator sludge, leakages, waste oil."]},
+{t:"Surveys and IOPP certificate", b:[
+"IOPP (International Oil Pollution Prevention) certificate with Supplement: Form A for non-tankers, Form B for tankers.",
+"Maximum validity 5 years. Surveys: initial, renewal, intermediate and annual.",
+"The certificate and its Supplement must be on board and valid: the first document asked for in PSC."]},
+{t:"Machinery space bilge discharge (Reg. 15)", b:[
+"Ships of 400 GT and above. Discharge overboard is allowed only if ALL of these conditions are met:",
+"• the ship is proceeding en route;",
+"• oil content of the effluent without dilution ≤ 15 ppm;",
+"• the oil filtering equipment (15 ppm separator) is in operation, with alarm and automatic stopping;",
+"• the mixture does not come from cargo pump-room bilges (tankers) and is not mixed with cargo residues.",
+"In a special area the same strict conditions apply: any dilution or bypass is prohibited.",
+"Ships under 400 GT: retain on board and discharge ashore, or discharge in accordance with the rules for their category.",
+"Prohibited: using the bypass, the «magic pipe», or diluting the effluent to reach 15 ppm."]},
+{t:"Oily water separator (Reg. 14)", b:[
+"Approved equipment per MEPC.107(49): separator with 15 ppm alarm and automatic stopping device.",
+"Checks: 15 ppm meter calibration, alarm test, filter condition, recirculation solenoid valve, automatic stop operation.",
+"The 15 ppm meter's recorder must keep the data (at least 18 months under the applicable resolution): check the model on board.",
+"After each discharge: ORB entry (code D or E) and equipment status (code F)."]},
+{t:"Oil residues / sludge (Reg. 12, 13)", b:[
+"Reg. 12: ships of 400 GT and above must have sludge tanks with enough capacity for the voyage duration.",
+"Reg. 13: standard discharge connection (flange) to reception facilities: outside diameter 215 mm, bolt circle 183 mm, 6 holes of 22 mm, thickness 20 mm (confirm on the ship's drawings).",
+"Sludge must not be discharged overboard: deliver ashore or burn in an approved incinerator (if fitted).",
+"Keep the reception facility receipt (MARPOL receipt) with the Oil Record Book."]},
+{t:"Oil Record Book, Part I (machinery spaces)", b:[
+"Mandatory for ships of 400 GT and above (tankers from 150 GT). Part II covers tanker cargo operations.",
+"Each operation is signed by the officer in charge; each page is signed by the Master.",
+"Retention: 3 years after the last entry, on board and readily available for inspection.",
+"Operation codes:",
+"A: ballasting or cleaning of fuel oil tanks",
+"B: discharge of dirty ballast or cleaning water from fuel oil tanks",
+"C: collection and disposal of oil residues (sludge and other oil residues)",
+"D: non-automatic discharge overboard (or other disposal) of bilge water accumulated in machinery spaces",
+"E: automatic discharge overboard of bilge water or disposal through the approved system",
+"F: condition of the oil filtering equipment",
+"G: accidental or other exceptional discharges of oil",
+"H: bunkering of fuel or bulk lubricating oil",
+"I: additional operational procedures and general remarks",
+"Each entry: date, code, item number, quantities, positions and details. No blank lines, no overwriting: an error is struck through with a single line, initialled and corrected beside it."]},
+{t:"SOPEP (Reg. 37)", b:[
+"Shipboard oil pollution emergency plan, approved by the Administration. Mandatory from 400 GT (tankers from 150 GT).",
+"Main content: reporting procedures, list of authorities and contacts, onboard actions to limit discharge, coordination with authorities.",
+"SOPEP equipment: absorbents, booms, adsorbent material, buckets, shovels, dispersants as per the plan. Check the inventory regularly.",
+"Drills: SOPEP drills recorded in the logbook."]},
+{t:"Special areas and polar regions", b:[
+"Annex I special areas: Mediterranean Sea, Baltic Sea, Black Sea, Red Sea, Gulfs area, Gulf of Aden, Antarctic area, North West European waters, Oman area of the Arabian Sea, Southern South African waters.",
+"Antarctic (Reg. 43): carriage or use of heavy fuel oil (HFO) as fuel or cargo is prohibited.",
+"Arctic: ban on HFO use since 1 July 2024 for most ships, with possible waivers until 2029. Check according to flag and route."]},
+{t:"Tankers: discharge criteria (overview)", b:[
+"Outside special areas, discharge of oily mixture from the cargo area is allowed only if: more than 50 nm from nearest land, en route, instantaneous rate ≤ 30 litres per nautical mile, total quantity ≤ 1/30,000 of the cargo, and ODME in operation.",
+"In special areas: discharge from the cargo area is prohibited (except clean/segregated ballast).",
+"This is an overview: details are in the tanker's Operations Manual and ODME plan."]},
+{t:"Chief engineer good practice", b:[
+"Test the separator and alarm periodically, and log the separator status (code F).",
+"Monitor sludge and bilge tank levels: never wait for saturation before landing to a shore facility.",
+"Seal/lock overboard discharge valves and the bypass (follow the SMS procedure).",
+"Keep port receipts with the Oil Record Book and cross-check volumes (consumption, sludge production).",
+"Train watchkeeping officers: a false entry creates personal liability in addition to the ship's."]}
+]},
+{id:"II", name:"Noxious liquid substances", color:"#D08A00", tag:"Bulk chemicals (NLS)", topics:[
+{t:"Substance categories", b:[
+"Category X: major hazard to marine resources or human health, discharge into the sea prohibited.",
+"Category Y: hazard to marine resources or amenities, quantity restrictions on discharge.",
+"Category Z: minor hazard, less strict restrictions.",
+"OS (Other Substances): no hazard, outside the annex.",
+"The list is in chapters 17/18 of the IBC Code and in MEPC circulars."]},
+{t:"Discharge conditions", b:[
+"Residues of X, Y, Z: discharge allowed only under conditions: ship en route at minimum speed (7 knots self-propelled), below the waterline, more than 12 nm from land, in water at least 25 m deep.",
+"Category X: prewash mandatory, with prewash water discharged to a reception facility.",
+"Antarctic: any discharge of noxious liquid substances is prohibited.",
+"Special area: in practice Annex II provides a special area only for the Antarctic."]},
+{t:"Documents and plans", b:[
+"Certificate of fitness (NLS or IBC/BCH) and approved Procedures and Arrangements Manual (P&A Manual).",
+"Cargo Record Book (NLS): loading, unloading, cleaning, discharges. Retention: 3 years.",
+"Shipboard marine pollution emergency plan for noxious liquid substances (SMPEP)."]}
+]},
+{id:"III", name:"Packaged substances", color:"#B3261E", tag:"Harmful substances in packaged form", topics:[
+{t:"Principle", b:[
+"Covers harmful substances carried in packages, containers, portable tanks, road tank vehicles or rail tank wagons.",
+"Marine pollutants are identified by the IMDG Code (mark: fish and tree).",
+"Requirements: suitable packing, marking and labelling, documentation (dangerous goods declaration), stowage, quantity limits.",
+"Jettisoning of packaged substances is prohibited, except to secure the safety of the ship or save life."]}
+]},
+{id:"IV", name:"Sewage", color:"#7A4B2A", tag:"Sewage from ships", topics:[
+{t:"Application and certificate", b:[
+"Ships of 400 GT and above, or certified to carry more than 15 persons.",
+"ISPP (International Sewage Pollution Prevention) certificate: maximum validity 5 years, initial/renewal surveys.",
+"Accepted equipment: approved treatment plant, comminuting and disinfecting installation, or holding tank."]},
+{t:"Discharge criteria", b:[
+"Approved treatment plant: discharge allowed anywhere if the effluent leaves no visible floating solids or discoloration of the water.",
+"Comminuted and disinfected sewage: discharge more than 3 nautical miles from the nearest land.",
+"Non-comminuted, non-disinfected sewage: more than 12 nautical miles, ship en route at not less than 4 knots, at a moderate discharge rate.",
+"Baltic Sea: special area for passenger ships, with stricter rules (nitrogen/phosphorus): check according to build date."]},
+{t:"Operation", b:[
+"Monitor effluent samples and the chlorinator/UV condition.",
+"Avoid discharging in ports or near the coast. The standard connection of the reception manifold is in principle the same as for oil."]}
+]},
+{id:"V", name:"Garbage", color:"#2E7D4F", tag:"Garbage from ships", topics:[
+{t:"Basic rule", b:[
+"Discharge of all garbage into the sea is prohibited, except in the cases expressly allowed (below).",
+"Always prohibited: plastics in any form (ropes, nets, bags), cooking oil, incinerator ashes from plastics, operational waste, electronic waste, fishing gear.",
+"Special area (including the Mediterranean): stricter rules, see the distance table."]},
+{t:"Permitted discharge distances", b:[
+"Comminuted/ground food waste (≤ 25 mm), outside special areas: more than 3 nautical miles from the nearest land.",
+"Non-comminuted food waste, outside special areas: more than 12 nautical miles.",
+"Food waste in a special area: more than 12 nautical miles, comminuted or ground to 25 mm maximum, ship en route.",
+"Cargo residues not harmful to the marine environment (non-HME): more than 12 nautical miles outside special areas; specific conditions in special areas.",
+"Animal carcasses: as far from land as possible, under the rule's conditions.",
+"Non-harmful cleaning agents and additives in washing water: allowed."]},
+{t:"Mandatory documents", b:[
+"Garbage Management Plan: 100 GT and above, or certified for 15 persons or more. A responsible person is designated.",
+"Garbage Record Book: 400 GT and above, or certified for 15 persons or more. Retention: 2 years after the last entry.",
+"Each entry: date and time, position, category, estimated amount in m³, operation (discharge to sea, reception facility, incineration), signature; Master's signature on each page.",
+"Placards in the working language and in English, French or Spanish: ships of 12 m and above and platforms."]},
+{t:"Record book categories", b:[
+"Plastics; food waste; domestic waste; cooking oil; incinerator ashes; operational waste; animal carcasses; fishing gear; e-waste; cargo residues (HME or not).",
+"Accidentally lost garbage: entry and notification to the coastal State depending on severity."]}
+]},
+{id:"VI", name:"Air pollution", color:"#2B6CB0", tag:"Emissions and energy efficiency", topics:[
+{t:"Sulphur (SOx): fuel content", b:[
+"Global limit: 0.50 % m/m (since 1 January 2020).",
+"Emission Control Areas (ECA): 0.10 % m/m.",
+"Mediterranean: SOx ECA in force since 1 May 2025 (limit 0.10 %).",
+"Permitted alternative: approved exhaust gas cleaning system (scrubber/EGCS), with equivalent reduction.",
+"Fuel changeover before entering an ECA: written procedure, volumes in tanks, logged with date, time and position."]},
+{t:"Nitrogen oxides (NOx)", b:[
+"Applies to marine diesel engines above 130 kW installed on board, except those excluded by the regulation.",
+"Tier I (engines from 2000 to 2010), Tier II (installed from 1 January 2011), Tier III (from 1 January 2016, only in NECAs).",
+"Current NECAs: North America, US Caribbean, Baltic and North Sea (Tier III applicable from 2021 in the last two).",
+"Documents: engine EIAPP certificate, Technical File, Record Book of Engine Parameters."]},
+{t:"Bunkering: BDN and samples", b:[
+"Bunker Delivery Note (BDN): retained 3 years after delivery, with proof of sulphur content.",
+"Sealed and signed MARPOL sample kept on board at least 12 months or until the fuel is fully consumed.",
+"The supplier must be registered under local legislation. Fuel must not contain harmful substances or chemical waste."]},
+{t:"Energy efficiency: EEXI, CII, SEEMP", b:[
+"Ships of 400 GT and above: EEDI (new ships), EEXI (existing ships, since 2023), SEEMP.",
+"CII (Carbon Intensity Indicator): ships of 5000 GT and above, since 1 January 2023, rated A to E.",
+"Rating D three years in a row, or E in one year: corrective action plan in SEEMP Part III.",
+"Fuel consumption data collection (IMO DCS): ships of 5000 GT and above."]},
+{t:"Other requirements", b:[
+"Ozone-depleting substances (ODS): deliberate emission prohibited, new installations containing ODS prohibited (HCFC before 2020 excepted).",
+"Volatile organic compounds (VOC) for tankers: VOC management plan.",
+"Shipboard incinerators: approved per MEPC.76(40), incineration of certain products prohibited (PCBs, cargo, plastics containing heavy metals).",
+"IAPP (International Air Pollution Prevention) certificate with supplement; IEE (International Energy Efficiency Certificate)."]}
+]}
+],
+ZONES: [
+{a:"Annex I (oil)", z:"Mediterranean Sea, Baltic Sea, Black Sea, Red Sea, Gulfs area, Gulf of Aden, Antarctic area, North West European waters, Oman area of the Arabian Sea, Southern South African waters", med:true},
+{a:"Annex II (NLS)", z:"Antarctic", med:false},
+{a:"Annex IV (sewage)", z:"Baltic Sea (passenger ships)", med:false},
+{a:"Annex V (garbage)", z:"Mediterranean Sea, Baltic Sea, Black Sea, Red Sea, Gulfs area, North Sea, Antarctic area, Wider Caribbean Region", med:true},
+{a:"Annex VI SOx (0.10 %)", z:"Baltic Sea, North Sea, North America, US Caribbean, Mediterranean Sea (since 1 May 2025). The Canadian Arctic and Norwegian Sea ECAs entered into force on 1 March 2026 (fuel limits from 2027). The North-East Atlantic ECA was adopted at MEPC 84 for entry into force on 1 September 2027: check the dates.", med:true},
+{a:"Annex VI NOx (Tier III)", z:"North America, US Caribbean, Baltic Sea, North Sea", med:false}
+],
+CHECKLISTS: [
+{id:"c1", t:"Engine room: before PSC inspection (Annex I)", items:[
+"IOPP certificate + Supplement valid, annual/intermediate surveys endorsed",
+"Oil Record Book Part I: no blanks, signatures, pages signed by the Master",
+"Reception facility receipts attached to the ORB",
+"15 ppm separator: alarm and automatic stop tests done and logged",
+"15 ppm meter calibrated (valid certificate), data memory available",
+"Sludge and bilge tanks: levels consistent with ORB entries",
+"Overboard discharge valves and bypass: sealed / unmodified",
+"SOPEP on board, contacts up to date, SOPEP equipment complete",
+"Standard discharge connection (Reg. 13) on board and accessible",
+"No traces of oil in bilges or on piping"]},
+{id:"c2", t:"Garbage (Annex V)", items:[
+"Garbage Management Plan on board, responsible person designated",
+"Garbage Record Book completed and signed, kept 2 years",
+"Placards displayed in the working language and in English/French/Spanish",
+"Garbage segregation in place (plastics, household waste, cooking oil)",
+"Port discharge receipts kept",
+"Food waste comminuter working (25 mm)"]},
+{id:"c3", t:"Bunkering and emissions (Annex VI)", items:[
+"BDN received and filed (3 years), sulphur content checked",
+"Sealed and signed MARPOL sample kept at least 12 months",
+"Fuel changeover procedure posted and applied in ECAs",
+"Fuel changeover log: date, time, position, volumes",
+"IAPP, EIAPP certificates and engine Technical Files on board",
+"SEEMP (with Part III if needed) and IEE certificate on board"]},
+{id:"c4", t:"Sewage (Annex IV)", items:[
+"ISPP certificate valid",
+"Treatment plant: operation and alarm checked",
+"Holding tank: level, discharge valve closed in prohibited areas",
+"Standard collection connection available"]}
+],
+GLOSSARY: [
+["ODME","Oil Discharge Monitoring Equipment (tankers)"],
+["OWS","Oily Water Separator"],
+["ORB","Oil Record Book"],
+["GRB","Garbage Record Book"],
+["BDN","Bunker Delivery Note"],
+["ECA","Emission Control Area"],
+["NECA","NOx Emission Control Area"],
+["SECA","SOx Emission Control Area"],
+["SOPEP","Shipboard Oil Pollution Emergency Plan"],
+["SMPEP","Shipboard Marine Pollution Emergency Plan (NLS)"],
+["IOPP","International Oil Pollution Prevention certificate"],
+["IAPP","International Air Pollution Prevention certificate"],
+["EIAPP","Engine IAPP: engine certificate"],
+["ISPP","International Sewage Pollution Prevention certificate"],
+["IEE","International Energy Efficiency certificate"],
+["EEXI","Energy Efficiency Existing ship Index"],
+["EEDI","Energy Efficiency Design Index"],
+["CII","Carbon Intensity Indicator"],
+["SEEMP","Ship Energy Efficiency Management Plan"],
+["EGCS","Exhaust Gas Cleaning System (scrubber)"],
+["HFO","Heavy Fuel Oil"],
+["HME","Harmful to the Marine Environment"],
+["PSC","Port State Control"],
+["NLS","Noxious Liquid Substances"],
+["P&A Manual","Procedures and Arrangements Manual (Annex II)"]
+]
+};
+/* ================= Stockage & langue ================= */
+const mem = {};
+const store = {
+  get(k){ try { return localStorage.getItem(k); } catch(e){ return mem[k] || null; } },
+  set(k,v){ try { localStorage.setItem(k,v); } catch(e){ mem[k] = v; } }
+};
+const $ = s => document.querySelector(s);
+let lang = store.get("marpol_lang");            // "fr" | "en" | null (pas encore choisi)
+const L = (fr,en) => lang==="en" ? en : fr;
+const lab = x => Array.isArray(x) ? (lang==="en" ? x[1] : x[0]) : x;
+const D = () => lang==="en" ? EN : {ANNEXES, ZONES, CHECKLISTS, GLOSSARY};
+const OPT = {
+ "Oui":"Yes","Non":"No","Autre":"Other","Séparateur 15 ppm":"15 ppm separator","Installation de réception":"Reception facility",
+ "Installation de réception (à terre)":"Reception facility (ashore)","Transfert vers une autre caisse":"Transfer to another tank","Incinérateur":"Incinerator",
+ "Transfert vers caisse de rétention":"Transfer to holding tank","Système mis en mode automatique":"System set to automatic mode","Système remis en mode manuel":"System returned to manual mode",
+ "Essai périodique satisfaisant":"Periodic test satisfactory","Panne constatée":"Failure noted","Remis en service":"Returned to service","Huile de graissage en vrac":"Bulk lubricating oil",
+ "Plastiques":"Plastics","Déchets alimentaires":"Food waste","Déchets domestiques":"Domestic waste","Huile de cuisson":"Cooking oil","Cendres d'incinérateur":"Incinerator ashes",
+ "Déchets d'exploitation":"Operational waste","Carcasses d'animaux":"Animal carcasses","Engins de pêche":"Fishing gear","Déchets électroniques":"Electronic waste",
+ "Résidus de cargaison (non nocifs)":"Cargo residues (non-harmful)","Résidus de cargaison (nocifs HME)":"Cargo residues (HME)",
+ "Installation de réception (port)":"Reception facility (port)","Incinération à bord":"Incineration on board","Rejet à la mer":"Discharge to sea","Perte accidentelle":"Accidental loss",
+ "Terminé avant l'entrée en ECA":"Completed before entering ECA","Commencé après la sortie d'ECA":"Started after leaving ECA",
+ "Caisse à boues (sludge)":"Sludge tank","Caisse de rétention eaux de cale":"Bilge holding tank","Caisse huile usagée":"Waste oil tank",
+ "IOPP + Supplément (Annexe I)":"IOPP + Supplement (Annex I)","Équipement 15 ppm / séparateur : certificat d'agrément":"15 ppm equipment / separator: approval certificate",
+ "IAPP (Annexe VI)":"IAPP (Annex VI)","EIAPP moteurs + Dossier technique NOx":"Engine EIAPP + NOx Technical File","ISPP (Annexe IV)":"ISPP (Annex IV)",
+ "IEE (efficacité énergétique) + SEEMP":"IEE (energy efficiency) + SEEMP","Approbation du SOPEP":"SOPEP approval","Plan de gestion des déchets (GMP)":"Garbage Management Plan (GMP)"
+};
+const tv = v => (lang==="en" && OPT[v]) ? OPT[v] : v;
+const uid = () => Math.random().toString(36).slice(2,9);
+const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad = n => String(n).padStart(2,"0");
+function localDate(d=new Date()){ return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()); }
+function localTime(d=new Date()){ return pad(d.getHours())+":"+pad(d.getMinutes()); }
+function addMonths(s,n){ const d = new Date(s+"T12:00:00"); d.setMonth(d.getMonth()+n); return localDate(d); }
+function daysUntil(s){ return Math.round((new Date(s+"T12:00:00") - new Date(localDate()+"T12:00:00"))/86400000); }
+const fmt = (x,d=2) => isFinite(x) ? x.toLocaleString(lang==="en"?"en-GB":"fr-FR",{maximumFractionDigits:d}) : "…";
+const fdate = s => s ? s.split("-").reverse().join("/") : "";
+
+const DEFAULT_CERTS = ["IOPP + Supplément (Annexe I)","Équipement 15 ppm / séparateur : certificat d'agrément","IAPP (Annexe VI)",
+ "EIAPP moteurs + Dossier technique NOx","ISPP (Annexe IV)","IEE (efficacité énergétique) + SEEMP","Approbation du SOPEP","Plan de gestion des déchets (GMP)"];
+function defaults(){
+  return {ship:{},
+    tanks:[{id:uid(),name:"Caisse à boues (sludge)",cap:0,lvl:0},{id:uid(),name:"Caisse de rétention eaux de cale",cap:0,lvl:0},{id:uid(),name:"Caisse huile usagée",cap:0,lvl:0}],
+    certs:DEFAULT_CERTS.map(n => ({id:uid(),name:n,no:"",issue:"",expiry:"",next:""})),
+    orb:[], grb:[], bunker:[], change:[], checks:{}, news:[], newsUrl:"", newsChecked:0, newsSeen:"", deadlines:[], urgentShown:"", audit:[]};
+}
+const DB_KEY = "marpol_db_v2";
+function load(){ try { const s = store.get(DB_KEY); if (s) return Object.assign(defaults(), JSON.parse(s)); } catch(e){} return defaults(); }
+let db = load();
+function save(){ store.set(DB_KEY, JSON.stringify(db)); if (typeof scheduleSync === "function") scheduleSync(); }
+
+/* ================= Utilitaires UI ================= */
+function toast(t){ const e = $("#toast"); e.textContent = t; e.classList.add("on"); setTimeout(()=>e.classList.remove("on"),2200); }
+function copyText(t){ try { navigator.clipboard.writeText(t).then(()=>toast(L("Copié","Copied"))).catch(()=>toast(L("Copie impossible","Copy failed"))); } catch(e){ toast(L("Copie impossible","Copy failed")); } }
+function download(name,text,mime){
+  try { const b = new Blob([text],{type:mime}); const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = name; document.body.appendChild(a); a.click(); a.remove(); toast(L("Fichier créé","File created")); }
+  catch(e){ copyText(text); }
+}
+let formCtx = null;
+function optLabel(o){ return typeof o==="object" ? lab(o.l) : tv(o); }
+function openForm(title, fields, onSave, intro){
+  if (RO()) return roMsg();
+  formCtx = {fields, onSave, warned:null};
+  const body = fields.map(f => {
+    const id = "f_"+f.k; let inp;
+    if (f.type === "select") inp = `<select id="${id}">${f.opts.map(o => { const v = typeof o==="object"?o.v:o; return `<option value="${esc(v)}" ${String(f.def)===String(v)?"selected":""}>${esc(optLabel(o))}</option>`; }).join("")}</select>`;
+    else if (f.type === "textarea") inp = `<textarea id="${id}" rows="3">${esc(f.def||"")}</textarea>`;
+    else inp = `<input id="${id}" type="${f.type||"text"}" ${f.type==="number"?'inputmode="decimal" step="any"':""} value="${esc(f.def==null?"":f.def)}">`;
+    return `<label class="fld">${esc(lab(f.l))}${f.req?" *":""}${inp}${f.help?`<small>${esc(lab(f.help))}</small>`:""}</label>`;
+  }).join("");
+  $("#sheet").innerHTML = `<div class="sheet-in"><div class="sh-h"><b>${esc(title)}</b><button class="x" onclick="closeForm()" aria-label="${L("Fermer","Close")}">✕</button></div>
+   ${intro?`<p class="note2">${esc(intro)}</p>`:""}${body}<div id="ferr" class="ferr"></div><button class="primary" onclick="submitForm()">${L("Enregistrer","Save")}</button></div>`;
+  $("#sheet").classList.add("open");
+}
+function closeForm(){ $("#sheet").classList.remove("open"); $("#sheet").innerHTML = ""; formCtx = null; }
+function submitForm(){
+  const v = {}, er = $("#ferr");
+  for (const f of formCtx.fields){
+    const e = document.getElementById("f_"+f.k); let x = e.value.trim();
+    if (f.req && !x){ er.className = "ferr"; er.textContent = L("Champ obligatoire : ","Required field: ")+lab(f.l); e.focus(); return; }
+    if (f.type === "number" && x !== ""){ x = parseFloat(x); if (isNaN(x)){ er.textContent = L("Nombre invalide : ","Invalid number: ")+lab(f.l); return; } }
+    v[f.k] = x;
+  }
+  const r = formCtx.onSave(v);
+  if (r && r.err){ er.className = "ferr"; er.textContent = r.err; return; }
+  const w = r && r.warn;
+  if (w && formCtx.warned !== w){ formCtx.warned = w; er.className = "ferr warn"; er.textContent = w+" "+L("Appuyez encore sur Enregistrer pour confirmer.","Press Save again to confirm."); return; }
+  if (r && r.commit) r.commit();
+  save(); closeForm(); render(); toast(L("Enregistré","Saved"));
+}
+const B = (fr,en) => [fr,en];
+
+/* ================= Référentiels registres ================= */
+const YN = ["Oui","Non"];
+const ORB_CODES = {
+ A:{l:B("Ballastage / nettoyage de caisses à combustible","Ballasting / cleaning of fuel oil tanks"), f:[
+  {k:"tank",l:B("Caisse(s) concernée(s)","Tank(s) concerned"),req:1},{k:"clean",l:B("Nettoyée depuis le dernier transport d'huile ?","Cleaned since last carrying oil?"),type:"select",opts:YN},
+  {k:"pos",l:B("Position du navire","Ship's position")},{k:"qty",l:B("Quantité (m³)","Quantity (m³)"),type:"number"}]},
+ B:{l:B("Rejet de ballast sale / eau de lavage de caisses à combustible","Discharge of dirty ballast / fuel tank washing water"), f:[
+  {k:"tank",l:B("Caisse(s)","Tank(s)"),req:1},{k:"pos",l:B("Position (début / fin)","Position (start / end)"),req:1},{k:"speed",l:B("Vitesse (nœuds)","Speed (knots)"),type:"number"},
+  {k:"method",l:B("Méthode de rejet","Discharge method"),type:"select",opts:["Séparateur 15 ppm","Installation de réception","Autre"]},{k:"qty",l:B("Quantité rejetée (m³)","Quantity discharged (m³)"),type:"number",req:1}]},
+ C:{l:B("Collecte et élimination des résidus (boues)","Collection and disposal of oil residues (sludge)"), f:[
+  {k:"src",l:B("Caisse source","Source tank"),type:"select",opts:"TANKS"},{k:"qty",l:B("Quantité éliminée (m³)","Quantity disposed (m³)"),type:"number",req:1},
+  {k:"method",l:B("Méthode d'élimination","Disposal method"),type:"select",opts:["Installation de réception (à terre)","Transfert vers une autre caisse","Incinérateur","Autre"]},
+  {k:"port",l:B("Port / installation de réception","Port / reception facility"),help:B("Conserver le reçu MARPOL avec le registre.","Keep the MARPOL receipt with the record book.")},
+  {k:"left",l:B("Quantité restante dans la caisse (m³)","Quantity remaining in tank (m³)"),type:"number"}]},
+ D:{l:B("Rejet non automatique des eaux de cale (ou autre élimination)","Non-automatic discharge of bilge water (or other disposal)"), f:[
+  {k:"src",l:B("Caisse / source","Tank / source"),type:"select",opts:"TANKS"},{k:"qty",l:B("Quantité rejetée (m³)","Quantity discharged (m³)"),type:"number",req:1},
+  {k:"method",l:B("Méthode","Method"),type:"select",opts:["Séparateur 15 ppm","Installation de réception","Transfert vers caisse de rétention","Autre"]},
+  {k:"pos",l:B("Position du navire","Ship's position"),req:1,help:B("Rejet à 15 ppm seulement en route, séparateur avec alarme et arrêt automatique en service, sans dilution.","Discharge at 15 ppm only en route, separator with alarm and automatic stop in operation, no dilution.")}]},
+ E:{l:B("Rejet automatique des eaux de cale","Automatic discharge of bilge water"), f:[
+  {k:"mode",l:B("Opération","Operation"),type:"select",opts:["Système mis en mode automatique","Système remis en mode manuel"]},{k:"pos",l:B("Position du navire","Ship's position"),req:1}]},
+ F:{l:B("État du séparateur / équipement de filtrage","Condition of oil filtering equipment"), f:[
+  {k:"event",l:B("Événement","Event"),type:"select",opts:["Essai périodique satisfaisant","Panne constatée","Remis en service"]},{k:"reason",l:B("Cause / remarque (obligatoire en cas de panne)","Cause / remark (required if failure)")}]},
+ G:{l:B("Rejet accidentel ou exceptionnel","Accidental or exceptional discharge"), f:[
+  {k:"pos",l:B("Position / port","Position / port"),req:1},{k:"type",l:B("Type d'huile","Type of oil"),req:1},{k:"qty",l:B("Quantité approximative (m³)","Approximate quantity (m³)"),type:"number",req:1},
+  {k:"circ",l:B("Circonstances du rejet","Circumstances of discharge"),type:"textarea",req:1},{k:"act",l:B("Mesures prises","Actions taken"),type:"textarea"}]},
+ H:{l:B("Soutage de combustible / huile de graissage en vrac","Bunkering of fuel / bulk lubricating oil"), f:[
+  {k:"port",l:B("Lieu de soutage","Place of bunkering"),req:1},{k:"grade",l:B("Produit","Product"),type:"select",opts:["HFO","VLSFO","MGO / MDO","Huile de graissage en vrac"]},
+  {k:"qty",l:B("Quantité (tonnes ou m³)","Quantity (tonnes or m³)"),type:"number",req:1},{k:"tank",l:B("Caisse(s) de destination","Destination tank(s)")},{k:"bdn",l:B("N° BDN","BDN no.")}]},
+ I:{l:B("Procédures supplémentaires et remarques générales","Additional procedures and general remarks"), f:[{k:"rem",l:B("Remarques","Remarks"),type:"textarea",req:1}]}
+};
+const GRB_CATS = ["Plastiques","Déchets alimentaires","Déchets domestiques","Huile de cuisson","Cendres d'incinérateur","Déchets d'exploitation","Carcasses d'animaux","Engins de pêche","Déchets électroniques","Résidus de cargaison (non nocifs)","Résidus de cargaison (nocifs HME)"];
+const GRB_OPS = ["Installation de réception (port)","Incinération à bord","Rejet à la mer","Perte accidentelle"];
+const GRB_BANNED = ["Plastiques","Déchets domestiques","Huile de cuisson","Déchets d'exploitation","Engins de pêche","Déchets électroniques","Résidus de cargaison (nocifs HME)"];
+function grbCheck(v){
+  if (v.op !== "Rejet à la mer") return null;
+  if (GRB_BANNED.includes(v.cat)) return {err:L("Rejet à la mer interdit pour « "+v.cat+" » (Annexe V). Choisir installation de réception ou incinération.","Discharge to sea prohibited for “"+tv(v.cat)+"” (Annex V). Choose reception facility or incineration.")};
+  if (v.cat === "Déchets alimentaires"){
+    if (v.dist === "") return {err:L("Indiquer la distance à la terre la plus proche (milles marins).","Enter the distance to the nearest land (nautical miles).")};
+    const sp = v.special === "Oui", co = v.comm === "Oui", d = v.dist;
+    if (sp && !(co && d >= 12)) return {err:L("Zone spéciale : déchets alimentaires broyés (≤ 25 mm) et à plus de 12 milles seulement. Rejet refusé.","Special area: food waste only if comminuted (≤ 25 mm) and more than 12 nm away. Discharge refused.")};
+    if (!sp && co && d < 3) return {err:L("Déchets alimentaires broyés : minimum 3 milles de la terre. Rejet refusé.","Comminuted food waste: minimum 3 nm from land. Discharge refused.")};
+    if (!sp && !co && d < 12) return {err:L("Déchets alimentaires non broyés : minimum 12 milles de la terre. Rejet refusé.","Non-comminuted food waste: minimum 12 nm from land. Discharge refused.")};
+  } else if (v.cat === "Cendres d'incinérateur"){
+    return {warn:L("Cendres : rejet interdit si elles contiennent des plastiques ou résidus toxiques, et restreint en zone spéciale.","Ashes: discharge prohibited if they contain plastics or toxic residues, and restricted in special areas.")};
+  } else if (v.dist === "" || v.dist < 12){
+    return {warn:L("Résidus de cargaison / carcasses : vérifier les conditions (en général plus de 12 milles, hors zone spéciale).","Cargo residues / carcasses: check the conditions (generally more than 12 nm, outside special areas).")};
+  }
+  return null;
+}
+
+/* ================= Navigation ================= */
+const state = {tab:"bord", reg:"orb", ref:"annexes", annex:null, tool:"calc", q:""};
+function render(){
+  const m = $("#main");
+  document.documentElement.lang = lang==="en" ? "en" : "fr";
+  const names = {bord:L("Bord","Ship"), reg:L("Registres","Records"), tools:L("Outils","Tools"), ref:L("Annexes","Annexes")};
+  document.querySelectorAll(".tab").forEach(t => { t.classList.toggle("on", t.dataset.tab === state.tab); t.textContent = names[t.dataset.tab]; });
+  $("#shipname").textContent = db.ship.name ? db.ship.name : "";
+  $("#lang").textContent = lang==="en" ? "FR" : "EN";
+  $("#lang").setAttribute("aria-label", L("Change language: English","Changer de langue : français"));
+  $("#q").placeholder = L("Rechercher dans les annexes (ppm, ECA, BDN...)","Search the annexes (ppm, ECA, BDN...)");
+  $("#q").style.display = (state.tab==="ref") ? "block" : "none";
+  $("#bell").classList.toggle("dot", hasNew());
+  $("#bell").setAttribute("aria-label", L("Nouveautés MARPOL","MARPOL news"));
+  if (state.tab==="ref" && state.q.length >= 2) { m.innerHTML = viewSearch(); decorate(); return; }
+  if (state.tab==="bord") m.innerHTML = viewBord();
+  else if (state.tab==="reg") m.innerHTML = viewReg();
+  else if (state.tab==="news") m.innerHTML = viewNews();
+  else if (state.tab==="audit") m.innerHTML = viewAudit();
+  else if (state.tab==="tools") { m.innerHTML = viewTools(); if (state.tool==="calc") calcAll(); else counts(); }
+  else m.innerHTML = viewRef();
+  decorate();
+}
+function go(tab){ state.tab = tab; state.annex = null; state.q = ""; $("#q").value = ""; render(); window.scrollTo(0,0); }
+const pills = (items, cur, fn) => `<div class="pills">${items.map(i => `<button class="pill ${i[0]===cur?"on":""}" onclick="${fn}('${i[0]}')">${i[1]}</button>`).join("")}</div>`;
+function setLang(l){ lang = l; store.set("marpol_lang", l); INDEX = null; if (formCtx||$("#sheet").classList.contains("open")) closeForm(); render(); }
+function toggleLang(){ setLang(lang==="en" ? "fr" : "en"); }
+function langChooser(){
+  $("#sheet").innerHTML = `<div class="sheet-in"><div class="sh-h"><b>Langue / Language</b></div>
+   <p class="note2">Choisissez la langue de l'application. Vous pourrez la changer à tout moment avec le bouton en haut. / Choose the app language. You can change it at any time with the button at the top.</p>
+   <button class="opt" onclick="setLang('fr')"><span class="code">FR</span>Français</button>
+   <button class="opt" onclick="setLang('en')"><span class="code">EN</span>English</button></div>`;
+  $("#sheet").classList.add("open");
+}
+
+/* ================= BORD ================= */
+function certStatus(c){
+  const ds = [c.expiry, c.next].filter(Boolean).map(daysUntil);
+  if (!ds.length) return {cls:"na", txt:L("À renseigner","To be filled in"), n:9999};
+  const n = Math.min(...ds);
+  if (n < 0) return {cls:"ko2", txt:L("Échu depuis "+(-n)+" j","Expired "+(-n)+" d ago"), n};
+  if (n <= 90) return {cls:"warn2", txt:L("Dans "+n+" j","In "+n+" d"), n};
+  return {cls:"ok2", txt:L("Valide ("+n+" j)","Valid ("+n+" d)"), n};
+}
+function tankPct(t){ return t.cap > 0 ? t.lvl / t.cap * 100 : 0; }
+function viewBord(){
+  const s = db.ship, alerts = [];
+  db.certs.forEach(c => { const st = certStatus(c); if (st.cls==="ko2"||st.cls==="warn2") alerts.push(`<div class="al ${st.cls}"><b>${esc(tv(c.name))}</b><span>${st.txt}</span></div>`); });
+  db.tanks.forEach(t => { const p = tankPct(t); if (p >= 80) alerts.push(`<div class="al ${p>=90?"ko2":"warn2"}"><b>${esc(tv(t.name))}</b><span>${fmt(p,0)} % ${L("rempli : prévoir le débarquement","full: plan to land the contents")}</span></div>`); });
+  const unsigned = db.orb.filter(e => !e.masterSigned && !e.struck).length + db.grb.filter(e => !e.masterSigned && !e.struck).length;
+  if (unsigned) alerts.push(`<div class="al warn2"><b>${L("Registres","Records")}</b><span>${unsigned} ${L("inscription(s) sans visa du Commandant","entry(ies) without Master's signature")}</span></div>`);
+  const lastB = db.bunker[0];
+  return `<section class="panel"><div class="ph"><h2>${L("Navire","Ship")}</h2><button class="mini" onclick="editShip()">${L("Modifier","Edit")}</button></div>
+    ${s.name ? `<p class="big">${esc(s.name)}</p><p class="mut">IMO ${esc(s.imo||"—")} · ${esc(s.gt||"—")} GT · ${L("Pavillon","Flag")} ${esc(s.flag||"—")}${s.master?` · ${L("Cdt","Master")} ${esc(s.master)}`:""}${s.chief?` · ${L("Chef méc.","Chief eng.")} ${esc(s.chief)}`:""}</p>` : `<p class="mut">${L("Renseignez les informations du navire pour personnaliser les registres.","Enter the ship's details to personalise the records.")}</p>`}</section>
+  <section class="panel"><h2>${L("Alertes","Alerts")}</h2>${alerts.length?alerts.join(""):`<p class="mut">${L("Aucune alerte.","No alerts.")}</p>`}</section>
+  ${viewDeadlines()}
+  <section class="panel"><div class="ph"><h2>${L("Caisses (boues, cale, huile usagée)","Tanks (sludge, bilge, waste oil)")}</h2><button class="mini" onclick="editTank()">${L("+ Caisse","+ Tank")}</button></div>
+   ${db.tanks.map(t => { const p = tankPct(t); return `<div class="tk"><div class="tkh"><b>${esc(tv(t.name))}</b><span>${fmt(t.lvl)} / ${t.cap?fmt(t.cap):"?"} m³</span></div>
+    <div class="bar"><i class="${p>=90?"r":p>=80?"a":""}" style="width:${Math.min(100,p)}%"></i></div>
+    <div class="acts"><button class="mini" onclick="sound('${t.id}')">${L("Sondage","Sounding")}</button><button class="mini" onclick="editTank('${t.id}')">${L("Modifier","Edit")}</button></div></div>`; }).join("")}
+   <small class="mut">${L("Les inscriptions C et D du Oil Record Book réduisent automatiquement le niveau de la caisse source.","ORB entries C and D automatically reduce the level of the source tank.")}</small></section>
+  <section class="panel"><h2>${L("Certificats et visites","Certificates and surveys")}</h2>
+   ${db.certs.map(c => { const st = certStatus(c); return `<button class="cert" onclick="editCert('${c.id}')"><span class="dot ${st.cls}"></span><span class="cn"><b>${esc(tv(c.name))}</b><small>${c.no?"N° "+esc(c.no)+" · ":""}${c.expiry?L("Échéance ","Expiry ")+fdate(c.expiry):L("Échéance à saisir","Expiry to enter")}${c.next?L(" · Prochaine visite "," · Next survey ")+fdate(c.next):""}</small></span><em class="${st.cls}">${st.txt}</em></button>`; }).join("")}
+   <button class="ghost" onclick="editCert()">${L("+ Autre document","+ Other document")}</button></section>
+  <section class="panel"><h2>${L("Dernier soutage","Last bunkering")}</h2>${lastB ? `<p><b>${fdate(lastB.date)}</b> · ${esc(lastB.port)} · ${esc(tv(lastB.grade))} · ${fmt(lastB.qty)} · S ${fmt(lastB.sulphur)} %</p><p class="mut">${L("Échantillon MARPOL à conserver jusqu'au ","MARPOL sample to keep until ")}${fdate(addMonths(lastB.date,12))}. ${L("BDN à conserver jusqu'au ","BDN to keep until ")}${fdate(addMonths(lastB.date,36))}.</p>` : `<p class="mut">${L("Aucun soutage enregistré.","No bunkering recorded.")}</p>`}</section>
+  ${viewReports()}${viewAuditPanel()}${viewSecurity()}
+  <section class="panel"><h2>${L("Sauvegarde","Backup")}</h2>
+   <p class="mut">${L("Les données restent sur cet appareil. Faites une sauvegarde régulière et avant de changer de téléphone.","Data stays on this device. Back up regularly and before changing phone.")}</p>
+   <div class="acts"><button class="mini" onclick="exportDB()">${L("Exporter","Export")}</button><button class="mini" onclick="copyDB()">${L("Copier","Copy")}</button><button class="mini" onclick="importDB()">${L("Importer","Import")}</button></div></section>${viewAbout()}`;
+}
+function editShip(){
+  const s = db.ship;
+  openForm(L("Navire","Ship"), [
+   {k:"name",l:B("Nom du navire","Ship's name"),def:s.name,req:1},{k:"imo",l:B("N° IMO","IMO no."),def:s.imo},{k:"gt",l:B("Jauge brute (GT)","Gross tonnage (GT)"),def:s.gt,type:"number"},
+   {k:"flag",l:B("Pavillon","Flag"),def:s.flag},{k:"master",l:B("Commandant","Master"),def:s.master},{k:"chief",l:B("Chef mécanicien (officier responsable)","Chief engineer (officer in charge)"),def:s.chief}],
+   v => ({commit(){ db.ship = v; logA("ship", v.name); }}));
+}
+function editTank(id){
+  const t = db.tanks.find(x => x.id === id) || {};
+  openForm(id?L("Modifier la caisse","Edit tank"):L("Nouvelle caisse","New tank"), [
+   {k:"name",l:B("Nom","Name"),def:id?tv(t.name):"",req:1},{k:"cap",l:B("Capacité (m³)","Capacity (m³)"),type:"number",def:t.cap},{k:"lvl",l:B("Niveau actuel (m³)","Current level (m³)"),type:"number",def:t.lvl||0}],
+   v => ({commit(){ logA("tank", v.name+" : cap "+v.cap+" / niv. "+v.lvl+" m3"); if (id) Object.assign(t, v); else db.tanks.push({id:uid(), ...v}); }}));
+}
+function sound(id){
+  const t = db.tanks.find(x => x.id === id);
+  openForm(L("Sondage : ","Sounding: ")+tv(t.name), [{k:"lvl",l:B("Niveau mesuré (m³)","Measured level (m³)"),type:"number",def:t.lvl,req:1}],
+   v => v.lvl < 0 ? {err:L("Niveau négatif impossible.","Negative level is impossible.")} : (t.cap && v.lvl > t.cap) ? {err:L("Le niveau dépasse la capacité de la caisse.","The level exceeds the tank capacity.")} : {commit(){ logA("sound", tv(t.name)+" : "+t.lvl+" -> "+v.lvl+" m3"); t.lvl = v.lvl; }});
+}
+function editCert(id){
+  const c = db.certs.find(x => x.id === id) || {};
+  openForm(id?tv(c.name):L("Nouveau document","New document"), [
+   {k:"name",l:B("Désignation","Designation"),def:id?tv(c.name):"",req:1},{k:"no",l:B("Numéro","Number"),def:c.no},{k:"issue",l:B("Date de délivrance","Issue date"),type:"date",def:c.issue},
+   {k:"expiry",l:B("Date d'expiration","Expiry date"),type:"date",def:c.expiry},{k:"next",l:B("Prochaine visite (annuelle / intermédiaire)","Next survey (annual / intermediate)"),type:"date",def:c.next}],
+   v => ({commit(){ logA("cert", v.name+" : exp "+(v.expiry||"-")+" / visite "+(v.next||"-")); if (id) Object.assign(c, v); else db.certs.push({id:uid(), ...v}); }}));
+}
+function exportDB(){ download("marpol-chief-madjid-backup-"+localDate()+".json", JSON.stringify(db), "application/json"); }
+function copyDB(){ copyText(JSON.stringify(db)); }
+function importDB(){
+  openForm(L("Importer une sauvegarde","Import a backup"), [{k:"j",l:B("Coller le contenu de la sauvegarde","Paste the backup content"),type:"textarea",req:1}],
+   v => { let o; try { o = JSON.parse(v.j); } catch(e){ return {err:L("Texte invalide.","Invalid text.")}; } if (!o || !Array.isArray(o.orb)) return {err:L("Ce n'est pas une sauvegarde de cette application.","This is not a backup of this application.")};
+     return {warn:L("Cela remplace toutes les données actuelles.","This replaces all current data."), commit(){ db = Object.assign(defaults(), o); logA("import", ""); }}; });
+}
+
+/* ================= REGISTRES ================= */
+function viewReg(){
+  const tabs = [["orb","Oil Record Book"],["grb","Garbage"],["bunker",L("Soutage","Bunkering")],["change",L("Changement fuel","Fuel changeover")]];
+  return pills(tabs, state.reg, "setReg") + ({orb:viewORB, grb:viewGRB, bunker:viewBunker, change:viewChange}[state.reg])();
+}
+function setReg(r){ state.reg = r; render(); }
+function head(title, btn, extra){ return `<div class="ph"><h2>${title}</h2><div class="acts noprint"><button class="mini pr" onclick="${btn}">${L("+ Nouvelle inscription","+ New entry")}</button></div></div>${extra||""}`; }
+function tools(kind){ return `<div class="acts noprint tl"><button class="mini" onclick="visa('${kind}')">${L("Visa du Commandant","Master's signature")}</button><button class="mini" onclick="pdf('${kind}')">PDF</button><button class="mini" onclick="csv('${kind}')">CSV</button><button class="mini" onclick="window.print()">${L("Imprimer / PDF","Print / PDF")}</button></div>`; }
+function struckBlock(e){ return e.struck ? `<div class="stk">${L("Inscription barrée le ","Entry struck out on ")}${fdate(e.struck.date)} : ${esc(e.struck.reason)}</div>` : ""; }
+function actsFor(kind,e){ return `<div class="acts noprint">${e.struck?"":`<button class="mini" onclick="strike('${kind}','${e.id}')">${L("Barrer","Strike out")}</button>`}<button class="mini" onclick="showAtt('${kind}','${e.id}')">${L("Photos","Photos")} (${attCount(e)})</button></div>`; }
+const visBlock = e => e.masterSigned ? `<div class="vis">${L("Visé par le Commandant le ","Signed by the Master on ")}${fdate(e.masterSigned)}</div>` : "";
+function viewORB(){
+  return head(L("Oil Record Book, Partie I","Oil Record Book, Part I"),"newORB()",
+   `<p class="mut">${L("Machinery space operations. Conservation : 3 ans après la dernière inscription. Une erreur se barre (jamais effacée), avec motif.","Machinery space operations. Retention: 3 years after the last entry. An error is struck out (never erased), with a reason.")}</p>`) + tools("orb") +
+  (db.orb.length ? db.orb.map(e => { const c = ORB_CODES[e.code];
+    return `<article class="ent ${e.struck?"struck":""}"><div class="eh"><span class="code">${e.code}</span><div><b>${esc(lab(c.l))}</b><small>${fdate(e.date)} ${esc(e.time)}${e.officer?" · "+esc(e.officer):""}</small></div></div>
+    <div class="ed">${Object.keys(e.d).filter(k => e.d[k] !== "" && e.d[k] != null).map(k => { const f = c.f.find(f => f.k===k); return `<div><span>${esc(f?lab(f.l):k)}</span><b>${esc(tv(e.d[k]))}</b></div>`; }).join("")}</div>
+    ${visBlock(e)}${struckBlock(e)}${actsFor("orb",e)}</article>`; }).join("")
+   : `<p class="empty">${L("Aucune inscription. Commencez par « Nouvelle inscription ».","No entries. Start with “New entry”.")}</p>`);
+}
+function newORB(){
+  if (RO()) return roMsg();
+  $("#sheet").innerHTML = `<div class="sheet-in"><div class="sh-h"><b>${L("Choisir l'opération","Choose the operation")}</b><button class="x" onclick="closeForm()">✕</button></div>
+   ${Object.keys(ORB_CODES).map(k => `<button class="opt" onclick="formORB('${k}')"><span class="code">${k}</span>${esc(lab(ORB_CODES[k].l))}</button>`).join("")}</div>`;
+  $("#sheet").classList.add("open");
+}
+function tankOptions(){ return db.tanks.map(t => t.name).concat(["Autre"]); }
+function formORB(code, prefill){
+  const c = ORB_CODES[code], pf = prefill || {};
+  const fields = [{k:"date",l:B("Date","Date"),type:"date",def:localDate(),req:1},{k:"time",l:B("Heure","Time"),type:"time",def:localTime(),req:1}]
+   .concat(c.f.map(f => Object.assign({}, f, {opts: f.opts==="TANKS" ? tankOptions() : f.opts, def: pf[f.k]})))
+   .concat([{k:"officer",l:B("Officier responsable","Officer in charge"),def:db.ship.chief||""}]);
+  openForm(code+" : "+lab(c.l), fields, v => {
+    const d = {}; c.f.forEach(f => d[f.k] = v[f.k]);
+    if (code==="F" && d.event==="Panne constatée" && !d.reason) return {err:L("Précisez la cause de la panne.","State the cause of the failure.")};
+    let warn = null, commit;
+    if (code==="C" || code==="D"){
+      const t = db.tanks.find(x => x.name === d.src);
+      if (t){ if (d.qty > t.lvl) warn = L("La quantité dépasse le niveau enregistré de la caisse (","The quantity exceeds the recorded tank level (")+fmt(t.lvl)+" m³).";
+        commit = () => { logA("tankauto", tv(t.name)+" : -"+d.qty+" m3 ("+code+")"); t.lvl = Math.max(0, +(t.lvl - d.qty).toFixed(3)); if (d.left === "" || d.left == null) d.left = t.lvl; }; }
+    }
+    if (code==="D" && d.method==="Séparateur 15 ppm" && !warn) warn = L("Rappel : en route, ≤ 15 ppm, alarme et arrêt automatique en service, aucune dilution.","Reminder: en route, ≤ 15 ppm, alarm and automatic stop in operation, no dilution.");
+    return {warn, commit(){ if (commit) commit(); logA("orb", code+" "+v.date+" "+v.time+(d.qty!==undefined&&d.qty!==""?" / "+d.qty+" m3":"")); db.orb.unshift({id:uid(),date:v.date,time:v.time,code,d,officer:v.officer,struck:null,masterSigned:null}); }};
+  });
+}
+function strike(kind,id){
+  const e = db[kind].find(x => x.id === id);
+  openForm(L("Barrer l'inscription","Strike out the entry"), [{k:"reason",l:B("Motif de la correction","Reason for correction"),req:1,type:"textarea"}], v => ({commit(){ logA("strike", kind+" "+e.date+" "+(e.code||e.cat||"")+" : "+v.reason); e.struck = {date:localDate(), reason:v.reason}; }}),
+   L("L'inscription reste lisible. Inscrivez ensuite la ligne corrigée.","The entry remains legible. Then record the corrected line."));
+}
+function visa(kind){
+  const list = db[kind].filter(e => !e.masterSigned && !e.struck);
+  if (!list.length){ toast(L("Rien à viser","Nothing to sign")); return; }
+  openForm(L("Visa du Commandant","Master's signature"), [{k:"date",l:B("Date du visa","Signature date"),type:"date",def:localDate(),req:1},{k:"name",l:B("Nom du Commandant","Master's name"),def:db.ship.master||"",req:1}],
+   v => ({commit(){ logA("visa", kind+" x"+list.length+" : "+v.name); list.forEach(e => { e.masterSigned = v.date; e.master = v.name; }); }}), list.length+L(" inscription(s) seront visées."," entry(ies) will be signed."));
+}
+function csv(kind){
+  const q = s => '"'+String(s==null?"":s).replace(/"/g,'""')+'"';
+  let rows = [];
+  if (kind==="orb") { rows.push([L("Date","Date"),L("Heure","Time"),"Code",L("Opération","Operation"),L("Détails","Details"),L("Officier","Officer"),L("Visa Commandant","Master's signature"),L("Barrée","Struck out")]);
+    db.orb.slice().reverse().forEach(e => rows.push([e.date,e.time,e.code,lab(ORB_CODES[e.code].l),Object.keys(e.d).filter(k=>e.d[k]!=="").map(k=>k+"="+tv(e.d[k])).join("; "),e.officer,e.masterSigned||"",e.struck?e.struck.reason:""])); }
+  else if (kind==="grb") { rows.push([L("Date","Date"),L("Heure","Time"),L("Position","Position"),L("Catégorie","Category"),L("Quantité m3","Quantity m3"),L("Opération","Operation"),L("Détails","Details"),L("Officier","Officer"),L("Visa Commandant","Master's signature"),L("Barrée","Struck out")]);
+    db.grb.slice().reverse().forEach(e => rows.push([e.date,e.time,e.pos,tv(e.cat),e.qty,tv(e.op),e.det,e.officer,e.masterSigned||"",e.struck?e.struck.reason:""])); }
+  else if (kind==="bunker") { rows.push([L("Date","Date"),L("Port","Port"),L("Fournisseur","Supplier"),L("Produit","Product"),L("Quantité","Quantity"),L("Densité","Density"),L("Soufre %","Sulphur %"),L("Usage prévu","Intended use"),"BDN",L("Scellé échantillon","Sample seal"),L("Échantillon jusqu'au","Sample kept until"),L("BDN jusqu'au","BDN kept until")]);
+    db.bunker.slice().reverse().forEach(e => rows.push([e.date,e.port,e.supplier,tv(e.grade),e.qty,e.dens,e.sulphur,e.use,e.bdn,e.seal,addMonths(e.date,12),addMonths(e.date,36)])); }
+  else if (kind==="audit") { rows.push([L("Date","Date"),L("Heure","Time"),L("Événement","Event"),L("Détail","Detail")]);
+    (db.audit||[]).forEach(x => { const d = new Date(x.ts); rows.push([localDate(d), localTime(d), audLabel(x.k), x.d]); }); }
+  else { rows.push([L("Date","Date"),L("Heure","Time"),L("Sens","Direction"),L("Position","Position"),L("Caisse bas soufre","Low-sulphur tank"),L("Volume m3","Volume m3"),L("Remarques","Remarks")]);
+    db.change.slice().reverse().forEach(e => rows.push([e.date,e.time,tv(e.dir),e.pos,e.tank,e.vol,e.rem])); }
+  download("marpol-chief-madjid-"+kind+"-"+localDate()+".csv", "\ufeff"+rows.map(r => r.map(q).join(";")).join("\n"), "text/csv");
+}
+
+/* GRB */
+function viewGRB(){
+  return head("Garbage Record Book","formGRB()", `<p class="mut">${L("Conservation : 2 ans après la dernière inscription. Les rejets interdits sont refusés par l'application.","Retention: 2 years after the last entry. Prohibited discharges are refused by the application.")}</p>`) + tools("grb") +
+  (db.grb.length ? db.grb.map(e => `<article class="ent ${e.struck?"struck":""}"><div class="eh"><span class="code g">V</span><div><b>${esc(tv(e.cat))} : ${fmt(e.qty,3)} m³</b><small>${fdate(e.date)} ${esc(e.time)}${e.officer?" · "+esc(e.officer):""}</small></div></div>
+   <div class="ed"><div><span>${L("Opération","Operation")}</span><b>${esc(tv(e.op))}</b></div>${e.pos?`<div><span>Position</span><b>${esc(e.pos)}</b></div>`:""}${e.dist!==""&&e.dist!=null?`<div><span>${L("Distance de la terre","Distance from land")}</span><b>${fmt(e.dist)} NM</b></div>`:""}${e.det?`<div><span>${L("Détails","Details")}</span><b>${esc(e.det)}</b></div>`:""}</div>
+   ${visBlock(e)}${struckBlock(e)}${actsFor("grb",e)}</article>`).join("") : `<p class="empty">${L("Aucune inscription.","No entries.")}</p>`);
+}
+function formGRB(){
+  openForm("Garbage Record Book", [
+   {k:"date",l:B("Date","Date"),type:"date",def:localDate(),req:1},{k:"time",l:B("Heure","Time"),type:"time",def:localTime(),req:1},
+   {k:"cat",l:B("Catégorie","Category"),type:"select",opts:GRB_CATS},{k:"qty",l:B("Quantité estimée (m³)","Estimated quantity (m³)"),type:"number",req:1},
+   {k:"op",l:B("Opération","Operation"),type:"select",opts:GRB_OPS},{k:"pos",l:B("Position / port","Position / port")},
+   {k:"dist",l:B("Distance de la terre la plus proche (NM)","Distance from nearest land (NM)"),type:"number",help:B("Obligatoire pour un rejet à la mer.","Required for a discharge to sea.")},
+   {k:"special",l:B("Dans une zone spéciale ?","In a special area?"),type:"select",opts:["Non","Oui"],def:"Non",help:B("La Méditerranée est une zone spéciale Annexe V : choisir Oui.","The Mediterranean is an Annex V special area: choose Yes.")},
+   {k:"comm",l:B("Déchets alimentaires broyés (≤ 25 mm) ?","Food waste comminuted (≤ 25 mm)?"),type:"select",opts:["Oui","Non"]},
+   {k:"det",l:B("Détails (reçu, installation de réception...)","Details (receipt, reception facility...)")},{k:"officer",l:B("Officier responsable","Officer in charge"),def:db.ship.chief||""}],
+   v => { const r = grbCheck(v); if (r && r.err) return r;
+     return {warn:r&&r.warn, commit(){ logA("grb", v.cat+" "+v.qty+" m3 / "+v.op); db.grb.unshift({id:uid(),date:v.date,time:v.time,cat:v.cat,qty:v.qty,op:v.op,pos:v.pos,dist:v.dist,special:v.special,det:v.det,officer:v.officer,struck:null,masterSigned:null}); }}; },
+   L("Un rejet à la mer de plastiques, déchets domestiques, huile de cuisson, déchets d'exploitation, déchets électroniques ou engins de pêche est interdit.","Discharge to sea of plastics, domestic waste, cooking oil, operational waste, electronic waste or fishing gear is prohibited."));
+}
+
+/* Soutage */
+function viewBunker(){
+  return head(L("Registre des soutages","Bunker register"),"formBunker()", `<p class="mut">${L("BDN : 3 ans. Échantillon MARPOL scellé : au moins 12 mois à bord.","BDN: 3 years. Sealed MARPOL sample: at least 12 months on board.")}</p>`) + tools("bunker") +
+  (db.bunker.length ? db.bunker.map(e => { const lim = e.use==="ECA" ? 0.1 : 0.5, ok = e.sulphur <= lim;
+   return `<article class="ent"><div class="eh"><span class="code g">H</span><div><b>${esc(tv(e.grade))} : ${fmt(e.qty)}</b><small>${fdate(e.date)} · ${esc(e.port)}${e.supplier?" · "+esc(e.supplier):""}</small></div></div>
+   <div class="ed"><div><span>${L("Soufre","Sulphur")}</span><b>${fmt(e.sulphur)} % <em class="${ok?"ok":"ko"}">${ok?L("conforme","compliant"):L("supérieur à ","above ")+fmt(lim)+" %"}</em></b></div><div><span>${L("Usage prévu","Intended use")}</span><b>${e.use==="ECA"?L("ECA (0,10 %)","ECA (0.10 %)"):L("Mer libre (0,50 %)","Open sea (0.50 %)")}</b></div>
+   ${e.dens?`<div><span>${L("Densité à 15 °C","Density at 15 °C")}</span><b>${fmt(e.dens,1)} kg/m³</b></div>`:""}${e.bdn?`<div><span>${L("N° BDN","BDN no.")}</span><b>${esc(e.bdn)}</b></div>`:""}${e.seal?`<div><span>${L("Scellé échantillon","Sample seal")}</span><b>${esc(e.seal)}</b></div>`:""}
+   <div><span>${L("Échantillon à garder jusqu'au","Sample to keep until")}</span><b>${fdate(addMonths(e.date,12))}</b></div><div><span>${L("BDN à garder jusqu'au","BDN to keep until")}</span><b>${fdate(addMonths(e.date,36))}</b></div></div>
+   <div class="acts noprint"><button class="mini" onclick="bunkerToORB('${e.id}')">${L("Créer l'inscription ORB (H)","Create ORB entry (H)")}</button><button class="mini" onclick="showAtt('bunker','${e.id}')">${L("Photos","Photos")} (${attCount(e)})</button></div></article>`; }).join("") : `<p class="empty">${L("Aucun soutage.","No bunkering.")}</p>`);
+}
+function formBunker(){
+  openForm(L("Nouveau soutage","New bunkering"), [
+   {k:"date",l:B("Date","Date"),type:"date",def:localDate(),req:1},{k:"port",l:B("Port / lieu","Port / place"),req:1},{k:"supplier",l:B("Fournisseur","Supplier")},
+   {k:"grade",l:B("Produit","Product"),type:"select",opts:["HFO","VLSFO","MGO / MDO","Huile de graissage en vrac"]},{k:"qty",l:B("Quantité (tonnes)","Quantity (tonnes)"),type:"number",req:1},
+   {k:"dens",l:B("Densité à 15 °C (kg/m³)","Density at 15 °C (kg/m³)"),type:"number"},{k:"sulphur",l:B("Soufre (% m/m, selon BDN)","Sulphur (% m/m, per BDN)"),type:"number",req:1},
+   {k:"use",l:B("Usage prévu du combustible","Intended use of the fuel"),type:"select",opts:[{v:"SEA",l:B("Mer libre (limite 0,50 %)","Open sea (limit 0.50 %)")},{v:"ECA",l:B("ECA / Méditerranée (limite 0,10 %)","ECA / Mediterranean (limit 0.10 %)")}]},
+   {k:"bdn",l:B("N° BDN","BDN no.")},{k:"seal",l:B("N° de scellé de l'échantillon MARPOL","MARPOL sample seal no.")},{k:"tank",l:B("Caisse(s) de destination","Destination tank(s)")}],
+   v => { const lim = v.use==="ECA" ? 0.1 : 0.5; const warn = v.sulphur > lim ? L("Teneur en soufre supérieure à la limite de "+fmt(lim)+" % pour cet usage : combustible non conforme sans scrubber agréé. Notifier le Commandant et la compagnie.","Sulphur content above the "+fmt(lim)+" % limit for this use: non-compliant fuel without an approved scrubber. Notify the Master and the company.") : null;
+     return {warn, commit(){ (logA("bunker", v.port+" "+v.grade+" "+v.qty+" t / S "+v.sulphur+" %"), db.bunker.unshift(Object.assign({id:uid()}, v))); }}; },
+   L("Après l'enregistrement, vous pourrez créer l'inscription H du Oil Record Book.","After saving, you can create the Oil Record Book entry H."));
+}
+function bunkerToORB(id){ const e = db.bunker.find(x => x.id===id); setTimeout(() => formORB("H",{port:e.port,grade:e.grade,qty:e.qty,tank:e.tank,bdn:e.bdn}),0); }
+
+/* Changement de combustible */
+function viewChange(){
+  return head(L("Changement de combustible (ECA)","Fuel changeover (ECA)"),"formChange()", `<p class="mut">${L("Annexe VI : date, heure, position et volumes de combustible bas soufre en caisse à la fin du changement (entrée) ou au début (sortie).","Annex VI: date, time, position and volumes of low-sulphur fuel in tanks at the end of changeover (entry) or at the start (exit).")}</p>`) + tools("change") +
+  (db.change.length ? db.change.map(e => `<article class="ent"><div class="eh"><span class="code g">⇄</span><div><b>${esc(tv(e.dir))}</b><small>${fdate(e.date)} ${esc(e.time)}</small></div></div>
+   <div class="ed"><div><span>Position</span><b>${esc(e.pos)}</b></div><div><span>${L("Caisse(s) bas soufre","Low-sulphur tank(s)")}</span><b>${esc(e.tank)}</b></div><div><span>${L("Volume bas soufre","Low-sulphur volume")}</span><b>${fmt(e.vol)} m³</b></div>${e.rem?`<div><span>${L("Remarques","Remarks")}</span><b>${esc(e.rem)}</b></div>`:""}</div></article>`).join("") : `<p class="empty">${L("Aucun changement enregistré.","No changeover recorded.")}</p>`);
+}
+function formChange(){
+  openForm(L("Changement de combustible","Fuel changeover"), [
+   {k:"dir",l:B("Opération","Operation"),type:"select",opts:["Terminé avant l'entrée en ECA","Commencé après la sortie d'ECA"]},
+   {k:"date",l:B("Date","Date"),type:"date",def:localDate(),req:1},{k:"time",l:B("Heure","Time"),type:"time",def:localTime(),req:1},
+   {k:"pos",l:B("Position du navire","Ship's position"),req:1},{k:"tank",l:B("Caisse(s) bas soufre","Low-sulphur tank(s)"),req:1},{k:"vol",l:B("Volume bas soufre en caisse (m³)","Low-sulphur volume in tank (m³)"),type:"number",req:1},{k:"rem",l:B("Remarques","Remarks")}],
+   v => ({commit(){ (logA("change", v.dir+" "+v.pos), db.change.unshift(Object.assign({id:uid()}, v))); }}));
+}
+
+/* ================= OUTILS ================= */
+function viewTools(){ return pills([["calc",L("Calculateurs","Calculators")],["lists","Check-lists"]], state.tool, "setTool") + (state.tool==="calc" ? viewCalc() : viewLists()); }
+function setTool(t){ state.tool = t; render(); }
+function viewCalc(){
+  return `<section class="tool"><h2>${L("Teneur en huile (ppm)","Oil content (ppm)")}</h2>
+   <div class="row"><label>${L("Huile (mL)","Oil (mL)")}<input id="p1" type="number" inputmode="decimal" value="15"></label><label>${L("Mélange (litres)","Mixture (litres)")}<input id="p2" type="number" inputmode="decimal" value="1000"></label></div><div class="out" id="po"></div></section>
+  <section class="tool"><h2>${L("Quantité maximale d'huile à 15 ppm","Maximum oil quantity at 15 ppm")}</h2>
+   <div class="row"><label>${L("Débit (m³/h)","Flow (m³/h)")}<input id="d1" type="number" inputmode="decimal" value="5"></label><label>${L("Durée (h)","Duration (h)")}<input id="d2" type="number" inputmode="decimal" value="2"></label></div><div class="out" id="do"></div></section>
+  <section class="tool"><h2>${L("Capacité minimale caisse à boues (Reg. 12)","Minimum sludge tank capacity (Reg. 12)")}</h2>
+   <div class="row"><label>${L("Combustible","Fuel")}<select id="s1"><option value="0.015">${L("HFO épuré (K1 = 0,015)","Purified HFO (K1 = 0.015)")}</option><option value="0.005">${L("Diesel ou HFO non épuré (K1 = 0,005)","Diesel or unpurified HFO (K1 = 0.005)")}</option></select></label>
+   <label>${L("Consommation (m³/jour)","Consumption (m³/day)")}<input id="s2" type="number" inputmode="decimal" value="30"></label><label>${L("Durée D (jours)","Duration D (days)")}<input id="s3" type="number" inputmode="decimal" value="30"></label></div>
+   <div class="out" id="so"></div><small>V1 = K1 × C × D. ${L("Sans donnée précise, D = 30 jours.","Without precise data, D = 30 days.")}</small></section>
+  <section class="tool"><h2>${L("Soufre du combustible (Annexe VI)","Fuel sulphur (Annex VI)")}</h2>
+   <div class="row"><label>${L("Zone","Area")}<select id="x1"><option value="0.5">${L("Mer libre, limite 0,50 %","Open sea, limit 0.50 %")}</option><option value="0.1">${L("ECA (dont Méditerranée), limite 0,10 %","ECA (incl. Mediterranean), limit 0.10 %")}</option></select></label>
+   <label>${L("Soufre du BDN (% m/m)","BDN sulphur (% m/m)")}<input id="x2" type="number" inputmode="decimal" step="0.01" value="0.45"></label></div><div class="out" id="xo"></div></section>
+  <section class="tool"><h2>${L("Limite NOx par moteur (g/kWh)","NOx limit per engine (g/kWh)")}</h2>
+   <div class="row"><label>Tier<select id="n1"><option value="1">Tier I</option><option value="2" selected>Tier II</option><option value="3">Tier III</option></select></label>
+   <label>${L("Vitesse nominale n (tr/min)","Rated speed n (rpm)")}<input id="n2" type="number" inputmode="decimal" value="120"></label></div><div class="out" id="no"></div><small>${L("Tier III : seulement en NECA.","Tier III: only in NECAs.")}</small></section>`;
+}
+const val = id => parseFloat(document.getElementById(id).value);
+function calcAll(){ ["p1","p2","d1","d2","s1","s2","s3","x1","x2","n1","n2"].forEach(i => document.getElementById(i).oninput = calc); calc(); }
+function calc(){
+  const ppm = val("p1")/1000/val("p2")*1e6;
+  $("#po").innerHTML = `<b>${fmt(ppm)} ppm</b> ${ppm<=15?"<span class='ok'>≤ 15 ppm</span>":"<span class='ko'>"+L("supérieur à 15 ppm : rejet interdit","above 15 ppm: discharge prohibited")+"</span>"}`;
+  const v = val("d1")*val("d2");
+  $("#do").innerHTML = `${L("Volume rejeté : ","Volume discharged: ")}<b>${fmt(v)} m³</b><br>${L("Huile maximale à 15 ppm : ","Maximum oil at 15 ppm: ")}<b>${fmt(v*15)} mL</b>`;
+  $("#so").innerHTML = `${L("V1 minimal : ","Minimum V1: ")}<b>${fmt(val("s1")*val("s2")*val("s3"))} m³</b>`;
+  const lim = val("x1"), s = val("x2");
+  $("#xo").innerHTML = s<=lim ? `<span class='ok'>${L("Conforme","Compliant")} (${fmt(s)} % ≤ ${fmt(lim)} %)</span>` : `<span class='ko'>${L("Non conforme","Non-compliant")} (${fmt(s)} % > ${fmt(lim)} %)</span>`;
+  const t = val("n1"), n = val("n2"); let r;
+  if (t===1) r = n<130 ? 17.0 : n<2000 ? 45*Math.pow(n,-0.2) : 9.8;
+  else if (t===2) r = n<130 ? 14.4 : n<2000 ? 44*Math.pow(n,-0.23) : 7.7;
+  else r = n<130 ? 3.4 : n<2000 ? 9*Math.pow(n,-0.2) : 1.96;
+  $("#no").innerHTML = `${L("Limite : ","Limit: ")}<b>${fmt(r)} g/kWh</b>`;
+}
+function viewLists(){
+  return `<p class="mut">${L("Cochez au fur et à mesure. L'état est gardé sur l'appareil.","Tick as you go. The state is kept on the device.")}</p>` + D().CHECKLISTS.map(c => `<details class="cl"><summary>${c.t} <span class="cnt" id="n-${c.id}"></span></summary>
+   ${c.items.map((x,i) => `<label class="chk"><input type="checkbox" ${db.checks[c.id+"-"+i]?"checked":""} onchange="tick('${c.id}',${i},this.checked)"><span>${x}</span></label>`).join("")}
+   <button class="ghost" onclick="resetList('${c.id}')">${L("Tout décocher","Untick all")}</button></details>`).join("");
+}
+function tick(id,i,v){ if (RO()){ roMsg(); render(); return; } db.checks[id+"-"+i] = v ? 1 : 0; save(); counts(); }
+function resetList(id){ if (RO()) return roMsg(); D().CHECKLISTS.find(x => x.id===id).items.forEach((_,i) => db.checks[id+"-"+i] = 0); save(); render(); document.querySelectorAll(".cl").forEach(d => d.open = true); }
+function counts(){ D().CHECKLISTS.forEach(c => { const e = document.getElementById("n-"+c.id); if (e) e.textContent = c.items.filter((_,i) => db.checks[c.id+"-"+i]).length+"/"+c.items.length; }); }
+
+
+/* ================= NOUVEAUTÉS / MISES À JOUR ================= */
+const NEWS = [
+{date:"2026-11-29", tag:"VI", fr:"Net-Zero Framework : adoption pas encore acquise", en:"Net-Zero Framework: adoption not yet secured",
+ sfr:"Approuvé en principe en avril 2025, l'adoption a été reportée en octobre 2025. Le MEPC 85 siège du 30 novembre au 3 décembre 2026, avec une session extraordinaire annoncée vers le 4 décembre. En cas d'adoption, l'entrée en vigueur serait d'environ 16 mois plus tard. À confirmer après le MEPC 85.",
+ sen:"Approved in principle in April 2025, adoption was postponed in October 2025. MEPC 85 meets from 30 November to 3 December 2026, with an extraordinary session reported around 4 December. If adopted, entry into force would follow about 16 months later. Confirm after MEPC 85."},
+{date:"2026-05-01", tag:"I", fr:"MEPC 84 : Annexe I, eaux de cale et IBTS (en projet)", en:"MEPC 84: Annex I, bilge water and IBTS (draft)",
+ sfr:"Des projets de modification autorisant le dewatering des eaux de cale par évaporation forcée et révisant les principes de l'IBTS ont été approuvés, pour adoption attendue au MEPC 85. Le numéro de règle est cité différemment selon les sources : vérifier dans le texte officiel.",
+ sen:"Draft amendments allowing forced-evaporation dewatering of bilge water and revising the IBTS principles were approved, with adoption expected at MEPC 85. Sources quote the regulation number differently: check the official text."},
+{date:"2026-05-01", tag:"VI", fr:"MEPC 84 : nouvelle ECA Atlantique Nord-Est", en:"MEPC 84: new North-East Atlantic ECA",
+ sfr:"Adoptée (SOx, particules, NOx), avec entrée en vigueur prévue le 1er septembre 2027. Les exigences sur le combustible s'appliquent ensuite avec un décalage : vérifier le calendrier exact.",
+ sen:"Adopted (SOx, particulate matter, NOx), with entry into force planned for 1 September 2027. Fuel requirements apply later with a delay: check the exact timetable."},
+{date:"2026-05-01", tag:"VI", fr:"MEPC 84 : profils d'exploitation multiples des moteurs", en:"MEPC 84: multiple engine operating profiles",
+ sfr:"Modifications adoptées (MEPC.408(84)) liées aux profils d'exploitation multiples des moteurs, applicables à partir du 1er septembre 2027.",
+ sen:"Amendments adopted (MEPC.408(84)) on multiple engine operating profiles, applicable from 1 September 2027."},
+{date:"2026-05-01", tag:"VI", fr:"MEPC 84 : accès élargi aux données DCS", en:"MEPC 84: wider access to DCS data",
+ sfr:"Adoption de modifications concernant l'accès aux données de consommation de combustible (Reg. 27, Annexe VI).",
+ sen:"Amendments adopted on access to fuel consumption data (Reg. 27, Annex VI)."},
+{date:"2026-09-01", tag:"VI", fr:"Code technique NOx : modifications applicables (à vérifier)", en:"NOx Technical Code: amendments applicable (to verify)",
+ sfr:"Des modifications du Code technique NOx (nouvelle certification du moteur après transformation importante) sont indiquées comme applicables depuis le 1er septembre 2026. Vérifier avec votre société de classification.",
+ sen:"Amendments to the NOx Technical Code (engine re-certification after major conversion) are reported as applicable from 1 September 2026. Check with your classification society."},
+{date:"2026-03-01", tag:"VI", fr:"ECA Arctique canadien et mer de Norvège en vigueur", en:"Canadian Arctic and Norwegian Sea ECAs in force",
+ sfr:"Entrées en vigueur le 1er mars 2026 ; les limites de soufre dans le combustible s'appliquent à partir de 2027.",
+ sen:"Entered into force on 1 March 2026; the fuel sulphur limits apply from 2027."},
+{date:"2026-01-01", tag:"V", fr:"Déclaration obligatoire des conteneurs perdus en mer", en:"Mandatory reporting of containers lost at sea",
+ sfr:"Applicable depuis le 1er janvier 2026 (MARPOL, Protocole I, et SOLAS).",
+ sen:"Applicable since 1 January 2026 (MARPOL Protocol I and SOLAS)."},
+{date:"2025-05-01", tag:"VI", fr:"ECA SOx de la Méditerranée en application", en:"Mediterranean SOx ECA in effect",
+ sfr:"Depuis le 1er mai 2025, limite de soufre de 0,10 % m/m en Méditerranée, ou usage d'un épurateur agréé. Vérifier le statut de votre pavillon vis-à-vis de l'Annexe VI.",
+ sen:"Since 1 May 2025, 0.10 % m/m sulphur limit in the Mediterranean, or use of an approved scrubber. Check your flag State's Annex VI status."}
+];
+const NEWS_LINKS = [
+ ["https://www.imo.org/en/MediaCentre/PressBriefings/Pages/default.aspx", "IMO: Press briefings"],
+ ["https://www.imo.org/en/MediaCentre/Pages/WhatsNew.aspx", "IMO: What's new"],
+ ["https://www.imo.org/en/about/pages/rss.aspx", "IMO: RSS feeds"]];
+function newsItems(){
+  const on = (db.news||[]).map(i => ({date:i.date||"", t:lang==="en"?(i.en||i.fr):(i.fr||i.en), s:lang==="en"?(i.sen||i.sfr):(i.sfr||i.sen), url:i.url, tag:"", online:true}));
+  const off = NEWS.map(i => ({date:i.date, t:lang==="en"?i.en:i.fr, s:lang==="en"?i.sen:i.sfr, url:"", tag:i.tag, online:false}));
+  return {on, off};
+}
+function hasNew(){ const n = newsItems(); return n.on.concat(n.off).some(i => i.date && i.date > (db.newsSeen||"")); }
+function openNews(){ state.prevSeen = db.newsSeen||""; db.newsSeen = localDate(); save(); go("news"); }
+function parseFeed(txt){
+  let items = [];
+  try {
+    const j = JSON.parse(txt); const arr = Array.isArray(j) ? j : (j.items||[]);
+    items = arr.map(i => ({date:String(i.date||"").slice(0,10), fr:i.title_fr||i.title||"", en:i.title_en||i.title||"", sfr:i.summary_fr||i.summary||"", sen:i.summary_en||i.summary||"", url:i.url||""}));
+  } catch(e){
+    const doc = new DOMParser().parseFromString(txt, "text/xml");
+    items = Array.from(doc.querySelectorAll("item, entry")).map(n => {
+      const g = s => { const e = n.querySelector(s); return e ? e.textContent.trim() : ""; };
+      const l = n.querySelector("link"); const url = l ? (l.getAttribute("href") || l.textContent.trim()) : "";
+      const d = g("pubDate") || g("published") || g("updated") || g("date"); const dt = new Date(d); const iso = isNaN(dt) ? "" : localDate(dt);
+      const sum = (g("description") || g("summary") || g("content")).replace(/<[^>]*>/g," ").replace(/\s+/g," ").trim().slice(0,300);
+      const ti = g("title"); return {date:iso, fr:ti, en:ti, sfr:sum, sen:sum, url};
+    });
+  }
+  return items.filter(i => i.fr || i.en).slice(0,40);
+}
+let fetching = false;
+async function fetchNews(manual){
+  if (!db.newsUrl){ if (manual) toast(L("Aucune source configurée","No source configured")); return; }
+  if (!navigator.onLine){ if (manual) toast(L("Hors connexion : réessayez en ligne","Offline: try again when connected")); return; }
+  if (fetching) return; fetching = true;
+  try {
+    const r = await fetch(db.newsUrl, {cache:"no-store"}); if (!r.ok) throw new Error("http "+r.status);
+    const items = parseFeed(await r.text()); if (!items.length) throw new Error("empty");
+    db.news = items; db.newsChecked = Date.now(); save();
+    if (manual) toast(items.length+L(" éléments reçus"," items received"));
+  } catch(e){ if (manual) toast(L("Échec de la mise à jour (source ou réseau)","Update failed (source or network)")); }
+  fetching = false; render();
+}
+function viewNews(){
+  const n = newsItems(), prev = state.prevSeen == null ? (db.newsSeen||"") : state.prevSeen;
+  const card = i => `<article class="ent news"><div class="eh">${i.tag?`<span class="code g">${i.tag}</span>`:`<span class="code">↓</span>`}<div><b>${esc(i.t)}</b><small>${i.date?fdate(i.date):""}${i.date && i.date>prev?` · <em class="ok">${L("Nouveau","New")}</em>`:""}</small></div></div>
+    ${i.s?`<p class="ns">${esc(i.s)}</p>`:""}${i.url && /^https?:\/\//.test(i.url)?`<p class="ns"><a href="${esc(i.url)}" target="_blank" rel="noopener">${L("Ouvrir la source","Open source")}</a></p>`:""}</article>`;
+  const last = db.newsChecked ? new Date(db.newsChecked).toLocaleString(lang==="en"?"en-GB":"fr-FR") : L("jamais","never");
+  return `<button class="back" onclick="go('bord')">‹ ${L("Retour","Back")}</button>
+  <h1 class="h">${L("Nouveautés MARPOL","MARPOL news")}</h1>
+  <section class="panel"><h2>${L("Mise à jour en ligne","Online update")}</h2>
+   <p class="mut">${L("Quand l'appareil est connecté, l'application récupère automatiquement les nouveautés depuis la source ci-dessous (au plus toutes les 12 h) et les garde pour la lecture hors connexion. Rien n'est envoyé quand l'application est fermée.","When the device is online, the app automatically fetches news from the source below (at most every 12 h) and keeps it for offline reading. Nothing is delivered while the app is closed.")}</p>
+   <label class="fld">${L("Source (URL d'un flux RSS, Atom ou JSON)","Source (URL of an RSS, Atom or JSON feed)")}<input id="nurl" type="url" inputmode="url" placeholder="https://" value="${esc(db.newsUrl||"")}"></label>
+   <div class="acts"><button class="mini pr" onclick="saveNewsUrl()">${L("Enregistrer et vérifier","Save and check")}</button></div>
+   <small class="mut">${L("Dernière vérification : ","Last check: ")}${last}</small>
+   <p class="mut">${L("Copiez l'adresse du flux « RSS for IMO Press Briefings » depuis la page RSS de l'OMI (lien ci-dessous) et collez-la ici.","Copy the address of the “RSS for IMO Press Briefings” feed from the IMO RSS page (link below) and paste it here.")}</p>
+   <div class="acts">${NEWS_LINKS.map(l => `<a class="mini lnk" href="${l[0]}" target="_blank" rel="noopener">${l[1]}</a>`).join("")}</div></section>
+  ${n.on.length ? `<h2 class="sub">${L("Reçu en ligne","Received online")}</h2>${n.on.map(card).join("")}` : ""}
+  <h2 class="sub">${L("Nouveautés intégrées (hors connexion)","Built-in news (offline)")}</h2>${n.off.map(card).join("")}
+  <p class="note">${L("Résumés rédigés à titre informatif, à confirmer avec les textes officiels de l'OMI et votre pavillon. Mise à jour de cette liste intégrée : nouvelle version de l'application.","Summaries for information only, to be confirmed against the official IMO texts and your flag State. This built-in list is updated with a new app version.")}</p>`;
+}
+function saveNewsUrl(){
+  if (RO()) return roMsg();
+  const v = $("#nurl").value.trim();
+  if (v && !/^https?:\/\//i.test(v)){ toast(L("Adresse invalide (http ou https)","Invalid address (http or https)")); return; }
+  db.newsUrl = v; db.newsChecked = 0; save(); fetchNews(true);
+}
+
+/* ================= RÉFÉRENCE ================= */
+function viewRef(){
+  const sub = pills([["annexes","Annexes"],["zones",L("Zones","Areas")],["gloss",L("Glossaire","Glossary")]], state.ref, "setRef");
+  if (state.ref==="zones") return sub + `<p class="mut">${L("Les lignes marquées couvrent la Méditerranée.","Marked lines cover the Mediterranean.")}</p>` + D().ZONES.map(z => `<div class="zone ${z.med?"med":""}"><b>${z.a}</b><p>${z.z}</p>${z.med?`<span class='tag'>${L("Méditerranée incluse","Mediterranean included")}</span>`:""}</div>`).join("") + `<p class="note">${L("Les listes évoluent : vérifier les dernières résolutions MEPC.","Lists evolve: check the latest MEPC resolutions.")}</p>`;
+  if (state.ref==="gloss") return sub + D().GLOSSARY.map(g => `<div class="gl"><b>${g[0]}</b><span>${g[1]}</span></div>`).join("");
+  return sub + (state.annex ? viewAnnex(state.annex) : viewHome());
+}
+function setRef(r){ state.ref = r; state.annex = null; render(); window.scrollTo(0,0); }
+function viewHome(){
+  return `<div class="grid">${D().ANNEXES.map(a => `<button class="card" style="--c:${a.color}" onclick="openAnnex('${a.id}')"><span class="num">${a.id}</span><span class="ct"><b>${a.name}</b><small>${a.tag}</small><small>${a.topics.length} ${L("sujets","topics")}</small></span></button>`).join("")}</div>
+  <p class="note">${L("Résumés rédigés à des fins de formation. Pour un audit, un PSC ou un doute, la référence reste l'édition consolidée officielle de l'OMI (IMO) et les instructions du pavillon.","Summaries written for training purposes. For an audit, PSC or any doubt, the reference remains the official IMO consolidated edition and your flag State's instructions.")}</p>`;
+}
+function openAnnex(id, topic){
+  state.tab = "ref"; state.ref = "annexes"; state.annex = id; state.q = ""; $("#q").value = ""; render(); window.scrollTo(0,0);
+  if (topic != null) setTimeout(() => { const e = document.getElementById("t"+topic); if (e){ e.open = true; e.scrollIntoView({block:"start"}); } }, 30);
+}
+function viewAnnex(id){
+  const a = D().ANNEXES.find(x => x.id === id);
+  return `<button class="back" onclick="state.annex=null;render()">‹ ${L("Toutes les annexes","All annexes")}</button>
+  <div class="ahead" style="--c:${a.color}"><span class="num">${a.id}</span><div><h1>${L("Annexe ","Annex ")}${a.id}</h1><p>${a.name}</p></div></div>
+  ${a.topics.map((t,i) => `<details id="t${i}" style="--c:${a.color}"><summary>${t.t}</summary><ul>${t.b.map(x => `<li>${x}</li>`).join("")}</ul></details>`).join("")}`;
+}
+let INDEX = null;
+function buildIndex(){ INDEX = []; D().ANNEXES.forEach(a => a.topics.forEach((t,i) => INDEX.push({a:a.id, i, color:a.color, title:t.t, text:(t.t+" "+t.b.join(" ")).toLowerCase(), raw:t.b}))); }
+function viewSearch(){
+  if (!INDEX) buildIndex();
+  const q = state.q.toLowerCase();
+  const hits = INDEX.filter(x => x.text.includes(q)), gl = D().GLOSSARY.filter(g => (g[0]+" "+g[1]).toLowerCase().includes(q));
+  return `<h1 class="h">${L("Résultats pour « ","Results for “")}${esc(state.q)}${L(" »","”")}</h1>
+  ${hits.map(h => { const line = h.raw.find(l => l.toLowerCase().includes(q)) || h.raw[0]; return `<button class="hit" style="--c:${h.color}" onclick="openAnnex('${h.a}',${h.i})"><b>${L("Annexe ","Annex ")}${h.a} · ${h.title}</b><span>${line}</span></button>`; }).join("")}
+  ${gl.map(g => `<div class="gl"><b>${g[0]}</b><span>${g[1]}</span></div>`).join("")}
+  ${hits.length+gl.length ? "" : `<p class='empty'>${L("Aucun résultat. Essayez un autre mot (ppm, ECA, BDN, 12 milles).","No results. Try another word (ppm, ECA, BDN, 12 nm).")}</p>`}`;
+}
+
+
+/* ================= SÉCURITÉ : PIN + MODE INSPECTEUR ================= */
+const RO = () => store.get("marpol_ro") === "1";
+function pinData(){ try { return JSON.parse(store.get("marpol_pin") || "null"); } catch(e){ return null; } }
+function mix(pin, salt){
+  const s = salt+":"+pin; let h1 = 0xdeadbeef ^ s.length, h2 = 0x41c6ce57 ^ pin.length;
+  for (let r = 0; r < 3000; r++){
+    for (let i = 0; i < s.length; i++){ const c = s.charCodeAt(i); h1 = Math.imul(h1 ^ c, 2654435761); h2 = Math.imul(h2 ^ c, 1597334677); }
+    h1 = Math.imul(h1 ^ (h1>>>16), 2246822507) ^ Math.imul(h2 ^ (h2>>>13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2>>>16), 2246822507) ^ Math.imul(h1 ^ (h1>>>13), 3266489909);
+  }
+  return (h2>>>0).toString(16) + (h1>>>0).toString(16);
+}
+function verifyPin(pin){ const d = pinData(); return !!d && mix(pin, d.salt) === d.h; }
+function failState(){ try { return JSON.parse(store.get("marpol_fail") || '{"n":0,"until":0}'); } catch(e){ return {n:0,until:0}; } }
+function lockoutLeft(){ return Math.max(0, Math.ceil((failState().until - Date.now())/1000)); }
+function noteFail(){ const f = failState(); f.n++; if (f.n >= 5) f.until = Date.now() + Math.min(600, 30 * Math.pow(2, f.n-5)) * 1000; store.set("marpol_fail", JSON.stringify(f)); }
+function hideLock(){ const el = $("#lock"); if (el) el.className = "lock"; }
+function showLock(o){
+  let el = $("#lock"); if (!el){ el = document.createElement("div"); el.id = "lock"; document.body.appendChild(el); }
+  el.className = "lock on";
+  el.innerHTML = `<div class="lk"><div class="lkt">${esc(o.title)}</div>${o.sub?`<p class="mut">${esc(o.sub)}</p>`:""}
+   <input id="lkin" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="PIN" aria-label="PIN"><div id="lkerr" class="ferr"></div>
+   <button class="primary" id="lkok">OK</button>${o.cancelable?`<button class="ghost" id="lkc">${L("Annuler","Cancel")}</button>`:""}${o.forgot?`<button class="ghost" id="lkf">${L("PIN oublié ?","Forgot PIN?")}</button>`:""}</div>`;
+  const inp = $("#lkin"); inp.focus();
+  const ok = () => {
+    const w = lockoutLeft(); if (w > 0){ $("#lkerr").textContent = L("Trop d'essais. Attendez "+w+" s.","Too many attempts. Wait "+w+" s."); return; }
+    if (verifyPin(inp.value)){ store.set("marpol_fail", '{"n":0,"until":0}'); hideLock(); if (o.onOk) o.onOk(); }
+    else { noteFail(); $("#lkerr").textContent = L("PIN incorrect.","Wrong PIN."); inp.value = ""; }
+  };
+  $("#lkok").onclick = ok; inp.onkeydown = e => { if (e.key === "Enter") ok(); };
+  if ($("#lkc")) $("#lkc").onclick = hideLock;
+  if ($("#lkf")) $("#lkf").onclick = forgotPin;
+}
+function forgotPin(){
+  const el = $("#lock");
+  el.innerHTML = `<div class="lk"><div class="lkt">${L("Effacer toutes les données ?","Erase all data?")}</div>
+   <p class="mut">${L("Sans le PIN, la seule solution est d'effacer l'application (registres, caisses, certificats). Vous pourrez ensuite importer une sauvegarde exportée. Tapez EFFACER pour confirmer.","Without the PIN, the only way out is to erase the app (records, tanks, certificates). You can then import an exported backup. Type ERASE to confirm.")}</p>
+   <input id="lkin" type="text" autocomplete="off" aria-label="${L("Confirmation","Confirmation")}"><div id="lkerr" class="ferr"></div>
+   <button class="primary" id="lkok">${L("Effacer","Erase")}</button><button class="ghost" id="lkc">${L("Annuler","Cancel")}</button></div>`;
+  $("#lkc").onclick = () => showLock({title:"MARPOL/CHIEF MADJID", sub:L("Entrez votre PIN","Enter your PIN"), forgot:true, onOk:afterUnlock});
+  $("#lkok").onclick = () => {
+    const v = $("#lkin").value.trim().toUpperCase();
+    if (v !== "EFFACER" && v !== "ERASE"){ $("#lkerr").textContent = L("Confirmation incorrecte.","Wrong confirmation."); return; }
+    try { Object.keys(localStorage).filter(k => k.indexOf("marpol_") === 0).forEach(k => localStorage.removeItem(k)); } catch(e){}
+    Object.keys(mem).forEach(k => delete mem[k]); location.reload();
+  };
+}
+function lockNow(){ if (!pinData()) return; showLock({title:"MARPOL/CHIEF MADJID", sub:L("Application verrouillée","Application locked"), forgot:true, onOk:()=>{}}); }
+function setPin(){
+  const open = () => openForm(pinData() ? L("Changer le PIN","Change PIN") : L("Définir un PIN","Set a PIN"), [
+    {k:"a",l:B("Nouveau PIN (4 à 8 chiffres)","New PIN (4 to 8 digits)"),type:"password",req:1},{k:"b",l:B("Confirmer le PIN","Confirm PIN"),type:"password",req:1}],
+    v => { if (!/^\d{4,8}$/.test(v.a)) return {err:L("Le PIN doit contenir 4 à 8 chiffres.","The PIN must be 4 to 8 digits.")};
+      if (v.a !== v.b) return {err:L("Les deux PIN sont différents.","The two PINs differ.")};
+      return {commit(){ logA("pin", "set"); const salt = uid()+uid(); store.set("marpol_pin", JSON.stringify({salt, h:mix(v.a, salt)})); store.set("marpol_fail",'{"n":0,"until":0}'); }}; },
+    L("Notez bien ce PIN. S'il est oublié, il faudra effacer les données (gardez une sauvegarde exportée).","Remember this PIN. If forgotten, data must be erased (keep an exported backup)."));
+  if (pinData()) showLock({title:L("PIN actuel","Current PIN"), cancelable:true, onOk:open}); else open();
+}
+function removePin(){ showLock({title:L("Supprimer le PIN","Remove PIN"), sub:L("Entrez le PIN actuel","Enter the current PIN"), cancelable:true, onOk:() => { logA("pin", "removed"); save(); store.set("marpol_pin",""); store.set("marpol_ro","0"); render(); toast(L("PIN supprimé","PIN removed")); }}); }
+function toggleInspector(){
+  if (RO()){ showLock({title:L("Quitter le mode inspecteur","Exit inspector mode"), sub:L("Entrez le PIN","Enter the PIN"), cancelable:true, onOk:() => { logA("inspector", "off"); save(); store.set("marpol_ro","0"); render(); }}); return; }
+  if (!pinData()){ toast(L("Définissez d'abord un PIN","Set a PIN first")); return; }
+  logA("inspector", "on"); save(); store.set("marpol_ro","1"); render(); window.scrollTo(0,0);
+}
+function viewSecurity(){
+  const has = !!pinData();
+  return `<section class="panel"><h2>${L("Sécurité","Security")}</h2>
+   <p class="mut">${has?L("PIN actif.","PIN active."):L("Aucun PIN défini.","No PIN set.")} ${L("Le PIN protège contre un accès occasionnel ; les données ne sont pas chiffrées. Gardez une sauvegarde exportée : en cas d'oubli du PIN, il faut effacer les données. Mode inspecteur : lecture seule, on n'en sort qu'avec le PIN.","The PIN protects against casual access; data is not encrypted. Keep an exported backup: if the PIN is forgotten, data must be erased. Inspector mode: read-only, exited only with the PIN.")}</p>
+   <div class="acts"><button class="mini" onclick="setPin()">${has?L("Changer le PIN","Change PIN"):L("Définir un PIN","Set a PIN")}</button>
+   ${has?`<button class="mini" onclick="lockNow()">${L("Verrouiller","Lock now")}</button><button class="mini" onclick="removePin()">${L("Supprimer le PIN","Remove PIN")}</button>`:""}
+   <button class="mini" onclick="toggleInspector()">${L("Mode inspecteur (lecture seule)","Inspector mode (read-only)")}</button></div></section>`;
+}
+function decorate(){
+  document.body.classList.toggle("ro", RO());
+  const m = $("#main");
+  if (RO()) m.insertAdjacentHTML("afterbegin", `<div class="robar"><span>${L("MODE INSPECTEUR : lecture seule","INSPECTOR MODE: read-only")}</span><button class="mini" onclick="toggleInspector()">${L("Quitter","Exit")}</button></div>`);
+}
+const roMsg = () => toast(L("Mode inspecteur : lecture seule","Inspector mode: read-only"));
+
+/* ================= ÉCHÉANCES ET RAPPELS ================= */
+function deadlineItems(){
+  const it = [];
+  db.certs.forEach(c => {
+    if (c.expiry) it.push({date:c.expiry, title:tv(c.name)+L(" : expiration"," : expiry"), src:"cert"});
+    if (c.next) it.push({date:c.next, title:tv(c.name)+L(" : prochaine visite"," : next survey"), src:"cert"});
+  });
+  db.bunker.forEach(b => {
+    const s = addMonths(b.date,12), d = addMonths(b.date,36);
+    if (daysUntil(s) >= -30 && daysUntil(s) <= 400) it.push({date:s, title:L("Échantillon MARPOL "+b.port+" : fin de conservation","MARPOL sample "+b.port+": end of retention"), src:"bunker"});
+    if (daysUntil(d) >= -30 && daysUntil(d) <= 400) it.push({date:d, title:L("BDN "+b.port+" : fin de conservation","BDN "+b.port+": end of retention"), src:"bunker"});
+  });
+  (db.deadlines||[]).forEach(x => it.push({date:x.date, title:x.title, src:"custom", id:x.id}));
+  return it.sort((a,b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+}
+const dlCls = n => n < 0 ? "ko2" : n <= 30 ? "warn2" : "ok2";
+const dlTxt = n => n < 0 ? L("en retard de "+(-n)+" j","overdue by "+(-n)+" d") : n === 0 ? L("aujourd'hui","today") : L("dans "+n+" j","in "+n+" d");
+const lnPlugin = () => { const P = window.Capacitor && window.Capacitor.Plugins; return P && P.LocalNotifications; };
+function viewDeadlines(){
+  const items = deadlineItems().filter(i => daysUntil(i.date) <= 365).slice(0,10);
+  const ln = lnPlugin();
+  return `<section class="panel"><div class="ph"><h2>${L("Échéances et rappels","Deadlines and reminders")}</h2><button class="mini pr" onclick="editDeadline()">${L("+ Échéance","+ Deadline")}</button></div>
+   ${items.length ? items.map(i => { const n = daysUntil(i.date); return `<div class="dl ${dlCls(n)}"><span class="dd">${fdate(i.date)}</span><span class="dt">${esc(i.title)}<small>${dlTxt(n)}</small></span>${i.src==="custom"?`<span class="acts noprint"><button class="mini pr" onclick="doneDeadline('${i.id}')">${L("Fait","Done")}</button><button class="mini pr" onclick="editDeadline('${i.id}')">${L("Modifier","Edit")}</button></span>`:""}</div>`; }).join("") : `<p class="mut">${L("Aucune échéance dans les 12 mois. Ajoutez par exemple l'étalonnage du 15 ppm meter.","No deadline within 12 months. Add for example the 15 ppm meter calibration.")}</p>`}
+   <p class="mut">${ln ? L("Rappels du téléphone (30 j, 7 j et le jour même, à 9 h), même application fermée.","Phone reminders (30 d, 7 d and on the day, at 9:00), even with the app closed.") : L("Alerte à l'ouverture de l'application pour les échéances de moins de 7 jours. Les rappels téléphone (application fermée) demandent la version APK avec le plugin de notifications (voir LISEZMOI).","Alert on opening the app for deadlines under 7 days. Phone reminders (app closed) require the APK build with the notifications plugin (see README).")}</p>
+   ${ln ? `<div class="acts"><button class="mini" onclick="enableReminders()">${L("Activer les rappels","Enable reminders")}</button></div>` : ""}</section>`;
+}
+function editDeadline(id){
+  const x = (db.deadlines||[]).find(d => d.id === id) || {};
+  openForm(id ? L("Modifier l'échéance","Edit deadline") : L("Nouvelle échéance","New deadline"), [
+    {k:"title",l:B("Intitulé (ex. étalonnage du 15 ppm meter)","Title (e.g. 15 ppm meter calibration)"),def:x.title,req:1},
+    {k:"date",l:B("Date d'échéance","Due date"),type:"date",def:x.date,req:1},
+    {k:"repeat",l:B("Répétition","Repeat"),type:"select",def:String(x.repeat||0),opts:[{v:"0",l:B("Aucune","None")},{v:"3",l:B("Tous les 3 mois","Every 3 months")},{v:"6",l:B("Tous les 6 mois","Every 6 months")},{v:"12",l:B("Tous les 12 mois","Every 12 months")}]}],
+    v => ({commit(){ logA("deadline", v.title+" : "+v.date); db.deadlines = db.deadlines || []; const o = {title:v.title, date:v.date, repeat:parseInt(v.repeat,10)||0}; if (id) Object.assign(x, o); else db.deadlines.push(Object.assign({id:uid()}, o)); }}));
+}
+function doneDeadline(id){
+  if (RO()) return roMsg();
+  const x = (db.deadlines||[]).find(d => d.id === id); if (!x) return;
+  logA("deadlinedone", x.title);
+  if (x.repeat){ let d = addMonths(x.date, x.repeat), g = 0; while (daysUntil(d) < 0 && g++ < 60) d = addMonths(d, x.repeat); x.date = d; toast(L("Prochaine échéance : ","Next deadline: ")+fdate(d)); }
+  else { db.deadlines = db.deadlines.filter(d => d.id !== id); toast(L("Échéance terminée","Deadline completed")); }
+  save(); render();
+}
+let syncT = null;
+function scheduleSync(){ clearTimeout(syncT); syncT = setTimeout(syncReminders, 1500); }
+async function enableReminders(){
+  const LN = lnPlugin(); if (!LN) return;
+  try { const p = await LN.requestPermissions(); if (p.display === "granted"){ await syncReminders(); toast(L("Rappels activés","Reminders enabled")); } else toast(L("Autorisation refusée par le téléphone","Permission denied by the phone")); }
+  catch(e){ toast(L("Rappels indisponibles","Reminders unavailable")); }
+}
+async function syncReminders(){
+  const LN = lnPlugin(); if (!LN) return;
+  try {
+    const p = await LN.checkPermissions(); if (p.display !== "granted") return;
+    const pend = await LN.getPending();
+    if (pend && pend.notifications && pend.notifications.length) await LN.cancel({notifications: pend.notifications.map(n => ({id:n.id}))});
+    const list = [], now = Date.now();
+    deadlineItems().forEach(i => [30,7,0].forEach(off => {
+      const at = new Date(i.date+"T09:00:00"); at.setDate(at.getDate() - off);
+      if (at.getTime() > now) list.push({at, title:"MARPOL/CHIEF MADJID", body:i.title+" : "+(off === 0 ? L("aujourd'hui","today") : L("dans "+off+" jours","in "+off+" days"))});
+    }));
+    list.sort((a,b) => a.at - b.at);
+    const notifications = list.slice(0,60).map((n,k) => ({id:1000+k, title:n.title, body:n.body, schedule:{at:n.at, allowWhileIdle:true}}));
+    if (notifications.length) await LN.schedule({notifications});
+  } catch(e){}
+}
+function showUrgent(){
+  const t = localDate(); if (db.urgentShown === t || $("#sheet").classList.contains("open") || !lang) return;
+  const it = deadlineItems().filter(i => daysUntil(i.date) <= 7); if (!it.length) return;
+  db.urgentShown = t; save();
+  $("#sheet").innerHTML = `<div class="sheet-in"><div class="sh-h"><b>${L("Échéances urgentes","Urgent deadlines")}</b><button class="x" onclick="closeForm()" aria-label="${L("Fermer","Close")}">✕</button></div>
+   ${it.map(i => { const n = daysUntil(i.date); return `<div class="dl ${dlCls(n)}"><span class="dd">${fdate(i.date)}</span><span class="dt">${esc(i.title)}<small>${dlTxt(n)}</small></span></div>`; }).join("")}
+   <button class="primary" onclick="closeForm()">OK</button></div>`;
+  $("#sheet").classList.add("open");
+}
+
+/* ================= RAPPORTS PDF ================= */
+const HW = [278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,
+ 667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,
+ 556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
+const LAT = {"≤":"<=","≥":">=","–":"-","—":"-","’":"'","‘":"'","“":'"',"”":'"',"…":"...","→":"->","⇄":"<->","œ":"\x9c","Œ":"\x8c","€":"\x80","•":"\x95"};
+function lat1(s){ let o = ""; for (const ch of String(s==null?"":s)){ if (LAT[ch] !== undefined) o += LAT[ch]; else { const c = ch.charCodeAt(0); o += c === 10 ? " " : (c >= 32 && c < 256) ? ch : "?"; } } return o; }
+function pw(s,size,bold){ let w = 0; for (let i = 0; i < s.length; i++){ const c = s.charCodeAt(i); w += (c >= 32 && c <= 126) ? HW[c-32] : 556; } return w * size / 1000 * (bold ? 1.06 : 1); }
+const pesc = s => s.replace(/\\/g,"\\\\").replace(/\(/g,"\\(").replace(/\)/g,"\\)");
+function wrapText(s, maxW, size, bold){
+  const out = []; let cur = "";
+  s.split(/\s+/).filter(Boolean).forEach(w => {
+    while (pw(w,size,bold) > maxW){ let k = w.length; while (k > 1 && pw(w.slice(0,k),size,bold) > maxW) k--; if (cur){ out.push(cur); cur = ""; } out.push(w.slice(0,k)); w = w.slice(k); }
+    const t = cur ? cur+" "+w : w;
+    if (pw(t,size,bold) <= maxW) cur = t; else { out.push(cur); cur = w; }
+  });
+  if (cur) out.push(cur); return out.length ? out : [""];
+}
+class Pdf {
+  constructor(o){ this.o = o; this.W = 595; this.H = 842; this.M = 42; this.pages = []; this.newPage(); }
+  newPage(){ this.cur = []; this.pages.push(this.cur); this.y = this.H - 96; }
+  room(h){ if (this.y - h < 58) this.newPage(); }
+  gap(n){ this.y -= n; }
+  line(s, o){ o = o || {}; const size = o.size || 9, x = o.x == null ? this.M : o.x; this.room(size*1.5);
+    this.cur.push("BT /"+(o.bold?"F2":"F1")+" "+size+" Tf "+x.toFixed(1)+" "+this.y.toFixed(1)+" Td ("+pesc(lat1(s))+") Tj ET"); this.y -= size*1.5; }
+  para(s, o){ o = o || {}; const size = o.size || 9, left = this.M + (o.indent||0), maxW = this.W - this.M - left;
+    wrapText(lat1(s), maxW, size, o.bold).forEach(l => this.line(l, {x:left, size, bold:o.bold})); }
+  h1(s){ this.room(40); this.gap(8); this.line(s, {size:13, bold:true}); this.rule(); }
+  rule(){ this.cur.push("0.5 w "+this.M+" "+(this.y+4).toFixed(1)+" m "+(this.W-this.M)+" "+(this.y+4).toFixed(1)+" l S"); this.y -= 6; }
+  sign(){
+    this.room(90); this.gap(18);
+    const w = (this.W - 2*this.M - 30) / 2, y = this.y;
+    [[L("Le Commandant","The Master"),this.M],[L("Le Chef mécanicien","The Chief Engineer"),this.M+w+30]].forEach(a => {
+      this.cur.push("0.5 w "+a[1]+" "+(y-36)+" m "+(a[1]+w)+" "+(y-36)+" l S");
+      this.cur.push("BT /F2 9 Tf "+a[1]+" "+y+" Td ("+pesc(lat1(a[0]))+") Tj ET");
+      this.cur.push("BT /F1 8 Tf "+a[1]+" "+(y-48)+" Td ("+pesc(lat1(L("Nom, date et signature","Name, date and signature")))+") Tj ET");
+    });
+    this.y -= 60;
+  }
+  build(){
+    const n = this.pages.length, o = this.o, objs = [];
+    const right = (s,size,bold,y) => "BT /"+(bold?"F2":"F1")+" "+size+" Tf "+(this.W-this.M-pw(lat1(s),size,bold)).toFixed(1)+" "+y+" Td ("+pesc(lat1(s))+") Tj ET";
+    objs[1] = "<< /Type /Catalog /Pages 2 0 R >>";
+    objs[2] = "<< /Type /Pages /Kids ["+this.pages.map((_,i) => (5+2*i)+" 0 R").join(" ")+"] /Count "+n+" >>";
+    objs[3] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>";
+    objs[4] = "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>";
+    this.pages.forEach((ops, i) => {
+      const hf = [
+        "BT /F2 12 Tf "+this.M+" 800 Td ("+pesc(lat1(o.ship))+") Tj ET",
+        "BT /F1 8 Tf "+this.M+" 787 Td ("+pesc(lat1(o.sub))+") Tj ET",
+        right(o.title, 10, true, 800), right(o.gen, 8, false, 787),
+        "0.8 w "+this.M+" 779 m "+(this.W-this.M)+" 779 l S",
+        "0.4 w "+this.M+" 46 m "+(this.W-this.M)+" 46 l S",
+        "BT /F1 7 Tf "+this.M+" 34 Td ("+pesc(lat1(o.foot))+") Tj ET",
+        right(L("Page ","Page ")+(i+1)+" / "+n, 8, false, 34)];
+      const body = hf.concat(ops).join("\n");
+      objs[5+2*i] = "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents "+(6+2*i)+" 0 R >>";
+      objs[6+2*i] = "<< /Length "+body.length+" >>\nstream\n"+body+"\nendstream";
+    });
+    let out = "%PDF-1.4\n"; const off = [];
+    for (let k = 1; k < objs.length; k++){ off[k] = out.length; out += k+" 0 obj\n"+objs[k]+"\nendobj\n"; }
+    const xr = out.length;
+    out += "xref\n0 "+objs.length+"\n0000000000 65535 f \n";
+    for (let k = 1; k < objs.length; k++) out += String(off[k]).padStart(10,"0")+" 00000 n \n";
+    out += "trailer\n<< /Size "+objs.length+" /Root 1 0 R >>\nstartxref\n"+xr+"\n%%EOF";
+    const u = new Uint8Array(out.length); for (let k = 0; k < out.length; k++) u[k] = out.charCodeAt(k) & 255; return u;
+  }
+}
+function newPdf(title){
+  const s = db.ship, d = new Date();
+  return new Pdf({title, ship:s.name || "-", sub:"IMO "+(s.imo||"-")+"  |  "+(s.gt||"-")+" GT  |  "+L("Pavillon","Flag")+" "+(s.flag||"-")+(s.master?"  |  "+L("Cdt","Master")+" "+s.master:"")+(s.chief?"  |  "+L("Chef méc.","Chief eng.")+" "+s.chief:""),
+    gen:L("Édité le ","Generated ")+fdate(localDate(d))+" "+localTime(d),
+    foot:"MARPOL/CHIEF MADJID - "+L("document de travail : le registre officiel approuvé par le pavillon fait foi.","working document: the flag-approved official record book prevails.")});
+}
+function pEntryEnd(d,e){
+  if (e.att && e.att.length) d.para(L("Pièces jointes","Attachments")+": "+e.att.length+" photo(s)", {indent:12,size:8});
+  d.para(L("Officier","Officer")+": "+(e.officer||"-")+"   |   "+L("Visa Cdt","Master sig.")+": "+(e.masterSigned?fdate(e.masterSigned):"________"), {indent:12,size:8});
+  if (e.struck) d.para(L("BARRÉE le ","STRUCK OUT on ")+fdate(e.struck.date)+": "+e.struck.reason, {indent:12,size:8,bold:true});
+  d.gap(5);
+}
+function secShip(d){
+  const s = db.ship; d.h1(L("Navire","Ship"));
+  d.para(L("Nom","Name")+": "+(s.name||"-")+"   IMO: "+(s.imo||"-")+"   GT: "+(s.gt||"-")+"   "+L("Pavillon","Flag")+": "+(s.flag||"-"));
+  d.para(L("Commandant","Master")+": "+(s.master||"-")+"   "+L("Chef mécanicien","Chief engineer")+": "+(s.chief||"-"));
+}
+function secCerts(d){
+  d.h1(L("Certificats et visites","Certificates and surveys"));
+  db.certs.forEach(c => { const st = certStatus(c);
+    d.para(tv(c.name)+(c.no?" (N° "+c.no+")":""), {bold:true,size:9}); 
+    d.para(L("Délivrance","Issued")+": "+(fdate(c.issue)||"-")+"   "+L("Expiration","Expiry")+": "+(fdate(c.expiry)||"-")+"   "+L("Prochaine visite","Next survey")+": "+(fdate(c.next)||"-")+"   ["+st.txt+"]", {indent:12,size:8.5}); });
+}
+function secTanks(d){
+  d.h1(L("Caisses","Tanks"));
+  db.tanks.forEach(t => d.para(tv(t.name)+": "+fmt(t.lvl)+" / "+(t.cap?fmt(t.cap):"?")+" m3"+(t.cap?" ("+fmt(tankPct(t),0)+" %)":""), {size:9}));
+}
+function secDeadlines(d){
+  d.h1(L("Échéances (12 mois)","Deadlines (12 months)"));
+  const it = deadlineItems().filter(i => daysUntil(i.date) <= 365);
+  if (!it.length) d.para(L("Aucune.","None.")); it.forEach(i => d.para(fdate(i.date)+"  -  "+i.title+"  ("+dlTxt(daysUntil(i.date))+")", {size:9}));
+}
+function secORB(d){
+  d.h1("Oil Record Book - "+L("Partie I (salle des machines)","Part I (machinery spaces)"));
+  if (!db.orb.length) d.para(L("Aucune inscription.","No entries."));
+  db.orb.slice().reverse().forEach(e => { const c = ORB_CODES[e.code]; d.room(46);
+    d.line(fdate(e.date)+" "+e.time+"   ["+e.code+"] "+lab(c.l), {bold:true});
+    Object.keys(e.d).filter(k => e.d[k] !== "" && e.d[k] != null).forEach(k => { const f = c.f.find(f => f.k === k); d.para((f?lab(f.l):k)+": "+tv(e.d[k]), {indent:12,size:8.5}); });
+    pEntryEnd(d,e); });
+}
+function secGRB(d){
+  d.h1("Garbage Record Book");
+  if (!db.grb.length) d.para(L("Aucune inscription.","No entries."));
+  db.grb.slice().reverse().forEach(e => { d.room(46);
+    d.line(fdate(e.date)+" "+e.time+"   "+tv(e.cat)+" : "+fmt(e.qty,3)+" m3", {bold:true});
+    d.para(L("Opération","Operation")+": "+tv(e.op)+(e.pos?"   Position: "+e.pos:"")+(e.dist!==""&&e.dist!=null?"   "+L("Distance","Distance")+": "+fmt(e.dist)+" NM":"")+(e.det?"   "+e.det:""), {indent:12,size:8.5});
+    pEntryEnd(d,e); });
+}
+function secBunker(d){
+  d.h1(L("Registre des soutages","Bunker register"));
+  if (!db.bunker.length) d.para(L("Aucun soutage.","No bunkering."));
+  db.bunker.slice().reverse().forEach(e => { d.room(50); const lim = e.use==="ECA" ? 0.1 : 0.5;
+    d.line(fdate(e.date)+"   "+e.port+"   "+tv(e.grade)+"   "+fmt(e.qty), {bold:true});
+    d.para(L("Fournisseur","Supplier")+": "+(e.supplier||"-")+"   BDN: "+(e.bdn||"-")+"   "+L("Scellé","Seal")+": "+(e.seal||"-")+"   "+L("Densité","Density")+": "+(e.dens?fmt(e.dens,1):"-"), {indent:12,size:8.5});
+    d.para(L("Soufre","Sulphur")+": "+fmt(e.sulphur)+" % ("+L("limite","limit")+" "+fmt(lim)+" % - "+(e.sulphur<=lim?L("conforme","compliant"):L("NON CONFORME","NON-COMPLIANT"))+")   "+L("Échantillon jusqu'au","Sample until")+": "+fdate(addMonths(e.date,12))+"   BDN: "+fdate(addMonths(e.date,36)), {indent:12,size:8.5});
+    d.gap(5); });
+}
+function secChange(d){
+  d.h1(L("Changements de combustible (ECA)","Fuel changeovers (ECA)"));
+  if (!db.change.length) d.para(L("Aucun changement enregistré.","No changeover recorded."));
+  db.change.slice().reverse().forEach(e => { d.room(40);
+    d.line(fdate(e.date)+" "+e.time+"   "+tv(e.dir), {bold:true});
+    d.para("Position: "+e.pos+"   "+L("Caisse(s) bas soufre","Low-sulphur tank(s)")+": "+e.tank+"   "+L("Volume","Volume")+": "+fmt(e.vol)+" m3"+(e.rem?"   "+e.rem:""), {indent:12,size:8.5}); d.gap(4); });
+}
+function buildReport(kind){
+  const T = {orb:"Oil Record Book", grb:"Garbage Record Book", bunker:L("Soutages","Bunkering"), change:L("Changement de combustible","Fuel changeover"), audit:L("Journal des modifications","Change log"), full:L("Dossier MARPOL complet","Complete MARPOL file")};
+  const d = newPdf(T[kind]);
+  if (kind === "full"){ secShip(d); secCerts(d); secDeadlines(d); secTanks(d); secORB(d); secGRB(d); secBunker(d); secChange(d); secAudit(d); }
+  else { ({orb:secORB, grb:secGRB, bunker:secBunker, change:secChange, audit:secAudit}[kind])(d); }
+  d.sign(); return d;
+}
+async function savePDF(name, bytes){
+  try {
+    const P = window.Capacitor && window.Capacitor.Plugins;
+    if (P && P.Filesystem && P.Share){
+      let bin = ""; for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      const w = await P.Filesystem.writeFile({path:name, data:btoa(bin), directory:"CACHE"});
+      await P.Share.share({title:name, url:w.uri, dialogTitle:name}); return;
+    }
+    const blob = new Blob([bytes], {type:"application/pdf"}), file = new File([blob], name, {type:"application/pdf"});
+    if (navigator.canShare && navigator.canShare({files:[file]})){ await navigator.share({files:[file], title:name}); return; }
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); a.remove(); toast(L("PDF créé","PDF created"));
+  } catch(e){ if (!e || e.name !== "AbortError") toast(L("Impossible de créer ou partager le PDF","Could not create or share the PDF")); }
+}
+function pdf(kind){ savePDF("marpol-"+kind+"-"+localDate()+".pdf", buildReport(kind).build()); }
+function viewReports(){
+  return `<section class="panel"><h2>${L("Rapports PDF","PDF reports")}</h2>
+   <p class="mut">${L("Rapport signable (en-tête navire, pages numérotées, cases Commandant et Chef mécanicien), prêt pour un PSC ou un audit.","Signable report (ship header, numbered pages, Master and Chief Engineer boxes), ready for PSC or audit.")}</p>
+   <div class="acts"><button class="mini pr2" onclick="pdf('full')">${L("Dossier complet","Complete file")}</button><button class="mini" onclick="pdf('orb')">ORB</button><button class="mini" onclick="pdf('grb')">GRB</button><button class="mini" onclick="pdf('bunker')">${L("Soutages","Bunkering")}</button><button class="mini" onclick="pdf('change')">${L("Changements fuel","Changeovers")}</button></div></section>`;
+}
+
+/* ================= JOURNAL DES MODIFICATIONS (AUDIT) ================= */
+const AUD = {ship:["Navire modifié","Ship edited"], tank:["Caisse enregistrée","Tank saved"], tankauto:["Niveau de caisse ajusté (ORB)","Tank level adjusted (ORB)"], sound:["Sondage","Sounding"],
+ cert:["Certificat modifié","Certificate edited"], import:["Sauvegarde importée","Backup imported"], orb:["Inscription ORB","ORB entry"], grb:["Inscription GRB","GRB entry"],
+ bunker:["Soutage enregistré","Bunkering recorded"], change:["Changement de combustible","Fuel changeover"], strike:["Inscription barrée","Entry struck out"], visa:["Visa du Commandant","Master's signature"],
+ deadline:["Échéance enregistrée","Deadline saved"], deadlinedone:["Échéance terminée","Deadline completed"], pin:["PIN modifié","PIN changed"], inspector:["Mode inspecteur","Inspector mode"],
+ att:["Photo ajoutée","Photo added"], attdel:["Photo supprimée","Photo deleted"]};
+function logA(k, d){ db.audit = db.audit || []; db.audit.push({ts:Date.now(), k, d:String(d==null?"":d)}); if (db.audit.length > 3000) db.audit.splice(0, db.audit.length - 3000); }
+const audLabel = k => { const a = AUD[k]; return a ? (lang==="en" ? a[1] : a[0]) : k; };
+const audWhen = ts => { const d = new Date(ts); return fdate(localDate(d))+" "+localTime(d); };
+function viewAuditPanel(){
+  const a = (db.audit||[]).slice(-5).reverse();
+  return `<section class="panel"><div class="ph"><h2>${L("Journal des modifications","Change log")}</h2><button class="mini" onclick="go('audit')">${L("Voir tout","View all")}</button></div>
+   ${a.length ? a.map(x => `<div class="dl"><span class="dd">${audWhen(x.ts)}</span><span class="dt">${esc(audLabel(x.k))}<small>${esc(x.d)}</small></span></div>`).join("") : `<p class="mut">${L("Aucune modification enregistrée.","No changes recorded.")}</p>`}
+   <p class="mut">${L("Chaque ajout, correction, visa et changement de niveau est daté. Ce journal n'est pas infalsifiable : il aide à la traçabilité, il ne remplace pas le registre approuvé.","Every addition, correction, signature and level change is time-stamped. This log is not tamper-proof: it supports traceability but does not replace the approved record book.")}</p></section>`;
+}
+function viewAudit(){
+  const all = (db.audit||[]).slice().reverse(), shown = all.slice(0,200);
+  return `<button class="back" onclick="go('bord')">‹ ${L("Retour","Back")}</button><h1 class="h">${L("Journal des modifications","Change log")}</h1>
+   <div class="acts noprint tl"><button class="mini" onclick="pdf('audit')">PDF</button><button class="mini" onclick="csv('audit')">CSV</button></div>
+   <p class="mut">${all.length} ${L("événement(s)","event(s)")}${all.length>200?L(" : les 200 derniers sont affichés (CSV et PDF : tout)."," : the latest 200 are shown (CSV and PDF: all)."):""}</p>
+   ${shown.map(x => `<div class="dl"><span class="dd">${audWhen(x.ts)}</span><span class="dt">${esc(audLabel(x.k))}<small>${esc(x.d)}</small></span></div>`).join("") || `<p class="empty">${L("Aucune modification enregistrée.","No changes recorded.")}</p>`}`;
+}
+function secAudit(d){
+  d.h1(L("Journal des modifications","Change log"));
+  const all = (db.audit||[]).slice().reverse();
+  if (!all.length) d.para(L("Aucun événement.","No events."));
+  all.forEach(x => d.para(audWhen(x.ts)+"  -  "+audLabel(x.k)+(x.d?" : "+x.d:""), {size:8.5}));
+}
+
+/* ================= PIÈCES JOINTES (photos de reçus, BDN) ================= */
+let idbP = null, attCtx = null; const memAtt = {};
+function idb(){
+  if (idbP) return idbP;
+  idbP = new Promise((res, rej) => { try { const r = indexedDB.open("marpol_att", 1); r.onupgradeneeded = () => r.result.createObjectStore("a", {keyPath:"id"}); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); } catch(e){ rej(e); } });
+  return idbP;
+}
+async function idbPut(o){ try { const d = await idb(); await new Promise((res,rej) => { const t = d.transaction("a","readwrite"); t.objectStore("a").put(o); t.oncomplete = res; t.onerror = () => rej(t.error); }); } catch(e){ memAtt[o.id] = o; } }
+async function idbGet(id){ if (memAtt[id]) return memAtt[id]; const d = await idb(); return new Promise((res,rej) => { const q = d.transaction("a","readonly").objectStore("a").get(id); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); }
+async function idbDel(id){ delete memAtt[id]; try { const d = await idb(); await new Promise((res,rej) => { const t = d.transaction("a","readwrite"); t.objectStore("a").delete(id); t.oncomplete = res; t.onerror = () => rej(t.error); }); } catch(e){} }
+function shrink(file){
+  return new Promise((res, rej) => {
+    const img = new Image(), u = URL.createObjectURL(file);
+    img.onload = () => { const k = Math.min(1, 1280 / Math.max(img.width, img.height)), c = document.createElement("canvas");
+      c.width = Math.round(img.width*k); c.height = Math.round(img.height*k); c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+      c.toBlob(b => { URL.revokeObjectURL(u); b ? res(b) : rej(new Error("blob")); }, "image/jpeg", 0.72); };
+    img.onerror = () => { URL.revokeObjectURL(u); rej(new Error("img")); }; img.src = u;
+  });
+}
+const attCount = e => (e.att||[]).length;
+async function showAtt(kind, id){
+  attCtx = {kind, id};
+  const e = db[kind].find(x => x.id === id); let th = "";
+  for (const a of (e.att||[])){ let r = null; try { r = await idbGet(a); } catch(err){}
+    if (r) th += `<div class="ph1"><img src="${URL.createObjectURL(r.blob)}" alt="" onclick="viewImg('${a}')"><div class="acts"><span class="mut">${fdate(localDate(new Date(r.ts)))}</span><button class="mini" onclick="delAttach('${a}')">${L("Supprimer","Delete")}</button></div></div>`; }
+  $("#sheet").innerHTML = `<div class="sheet-in"><div class="sh-h"><b>${L("Pièces jointes","Attachments")}</b><button class="x" onclick="closeForm()" aria-label="${L("Fermer","Close")}">✕</button></div>
+   <p class="note2">${L("Photos de reçus MARPOL, BDN, etc. Elles restent sur cet appareil et ne sont pas incluses dans l'export de sauvegarde.","Photos of MARPOL receipts, BDN, etc. They stay on this device and are not included in the backup export.")}</p>
+   <div class="thumbs">${th || `<p class="mut">${L("Aucune photo.","No photos.")}</p>`}</div>
+   <button class="primary" onclick="pickPhoto()">${L("Ajouter une photo","Add a photo")}</button></div>`;
+  $("#sheet").classList.add("open");
+}
+async function viewImg(a){
+  const r = await idbGet(a); if (!r) return;
+  $("#sheet").innerHTML = `<div class="sheet-in"><div class="sh-h"><b>${L("Photo","Photo")}</b><button class="x" onclick="showAtt('${attCtx.kind}','${attCtx.id}')" aria-label="${L("Retour","Back")}">✕</button></div><img class="big-img" src="${URL.createObjectURL(r.blob)}" alt=""></div>`;
+}
+function pickPhoto(){
+  if (RO()) return roMsg();
+  const i = document.createElement("input"); i.type = "file"; i.accept = "image/*";
+  i.onchange = async () => {
+    const f = i.files && i.files[0]; if (!f) return;
+    try {
+      const blob = await shrink(f), id = uid()+uid(), e = db[attCtx.kind].find(x => x.id === attCtx.id);
+      await idbPut({id, kind:attCtx.kind, ref:attCtx.id, ts:Date.now(), blob});
+      e.att = (e.att||[]).concat(id); logA("att", attCtx.kind+" "+(e.date||"")+" "+(e.code||e.cat||e.port||"")); save(); render(); showAtt(attCtx.kind, attCtx.id); toast(L("Photo ajoutée","Photo added"));
+    } catch(err){ toast(L("Image illisible","Unreadable image")); }
+  };
+  i.click();
+}
+function delAttach(a){
+  if (RO()) return roMsg();
+  const doDel = async () => { const e = db[attCtx.kind].find(x => x.id === attCtx.id); e.att = (e.att||[]).filter(x => x !== a); await idbDel(a);
+    logA("attdel", attCtx.kind+" "+(e.date||"")); save(); render(); showAtt(attCtx.kind, attCtx.id); };
+  if (pinData()) showLock({title:L("Supprimer la photo","Delete the photo"), sub:L("Entrez le PIN","Enter the PIN"), cancelable:true, onOk:doDel}); else doDel();
+}
+
+/* ================= À PROPOS & DÉMARRAGE ================= */
+const APP_VERSION = "2.2.0", CONTENT_DATE = "2026-11-29";
+function viewAbout(){
+  return `<section class="panel"><h2>${L("À propos","About")}</h2>
+   <p class="mut">MARPOL/CHIEF MADJID · ${L("version","version")} ${APP_VERSION} · ${L("contenu de référence à jour au ","reference content as of ")}${fdate(CONTENT_DATE)}</p>
+   <p class="mut">${L("Outil d'aide de bord et de révision. Il ne remplace ni les textes officiels de l'OMI, ni les registres approuvés par l'Administration du pavillon, qui font foi. L'usage d'un registre électronique doit être autorisé par le pavillon.","Shipboard support and review tool. It replaces neither the official IMO texts nor the record books approved by the flag Administration, which prevail. Use of an electronic record book must be authorised by the flag State.")}</p></section>`;
+}
+function afterUnlock(){ showUrgent(); syncReminders(); }
+function boot(){
+  if (pinData()) showLock({title:"MARPOL/CHIEF MADJID", sub:L("Entrez votre PIN","Enter your PIN"), forgot:true, onOk:afterUnlock});
+  else if (!lang) langChooser(); else afterUnlock();
+}
+let hiddenAt = 0;
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) hiddenAt = Date.now();
+  else if (pinData() && hiddenAt && Date.now() - hiddenAt > 60000 && !document.querySelector("#lock.on")) lockNow();
+});
+
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => go(t.dataset.tab));
+$("#lang").onclick = toggleLang;
+$("#bell").onclick = openNews;
+$("#q").oninput = e => { state.q = e.target.value.trim(); render(); };
+render();
+boot();
+if("serviceWorker" in navigator && location.protocol.startsWith("http") && !window.Capacitor) navigator.serviceWorker.register("sw.js").catch(function(){});
+window.addEventListener("online", () => { if (db.newsUrl) fetchNews(false); });
+setTimeout(() => { if (db.newsUrl && navigator.onLine && Date.now() - (db.newsChecked||0) > 12*3600*1000) fetchNews(false); }, 1500);
+</script></body></html>
